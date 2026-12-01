@@ -38,12 +38,12 @@ Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
 - Gjøremål (Pål sa ja 5.11.): endre `oppstart.sh` i claude-oppsett så den i skyøkter tilbakestiller lokal `main` til
   origin/main når den har gått fra hverandre og ikke har egne commits som mangler på origin. 5.11. hadde skykopien
   67 commits hver vei og `pull --ff-only` feilet. Kjør `synk-repoer.sh` etterpå.
-- Månedlig sjekk 2026-11-11 (733 nettsider; Instagram/Facebook hoppet over; Google-sjekk av 1030 steder gikk fra skyen):
-  - Stengt for godt hos Google: Oslo, Pillefyken (fjernet 11.11.). Ingen med annen status eller ikke funnet.
-  - Ødelagt nettside: London, V&A East Storehouse (404 på vam.ac.uk/east/storehouse; trolig https://www.vam.ac.uk/east/storehouse/visit, uendret siden 4.11.). Mexico City, Blanco Colima (404 på /es, forsiden svarer 200; uendret). Oslo, Berre Lekkert (berrelekkert.no): DNS finnes ikke fra skymiljøet, trolig nedlagt domene; ny sjekk neste gang.
-  - Uklart (proxy/TLS i skymiljøet, trolig ikke brudd): Spence Bakery, Maltby Street, Old Spitalfields Market, Kudu Collective, Le Panier Gourmand, Maguchi Kazunari, TCDC, Jungsik, Mexico City: bibliotecacentral.unam.mx, bibliotecavasconcelos.gob.mx, palacio.inba.gob.mx, estudiodiegorivera.bellasartes.gob.mx, looseblues.mx; 500/520/402 hos Andreas Murkudis, UTVBKS og Hardcover. 403/429 (hoteller, museer m.fl.) regnes som usikre.
-  - Videresender til annen adresse, ikke endret: Harraz, Café Lavery, Quentin, Beit Sabee, Das Neue Schwarz, Café Nín, Langt Langt Borte, Bellboy Berlin, Beauty & Essex, Oslo Fat City (til canva.site), Corinthia New York (bare portnummer/språkbane).
-  - Oppdatert (301 til ny adresse): Mexico City, Catedral Metropolitana (til catedralmetropolitanacdmx.com).
+- Månedlig sjekk 2026-12-01 (1057 nettsider og bookinglenker; Instagram/Facebook hoppet over; Google-sjekk av 1069 steder gikk fra skyen):
+  - Stengt for godt hos Google: ingen. Ingen med annen status eller ikke funnet.
+  - Ødelagt nettside: New York, L'Albero Dei Gelati (404 på alberodeigelati.com og www., nytt siden forrige sjekk; sjekk om den er nedlagt). Fortsatt: London, V&A East Storehouse (404 på vam.ac.uk/east/storehouse; trolig /visit); Mexico City, Blanco Colima (404 på /es, forsiden svarer 200); Oslo, Berre Lekkert (berrelekkert.no, DNS finnes ikke).
+  - Ødelagte bookinglenker: ingen (OpenTable-lenkene svarer ikke på curl; usikre som vanlig).
+  - Uklart (proxy/TLS/tidsavbrudd i skymiljøet, trolig ikke brudd): Spence Bakery, Maltby Street, Old Spitalfields Market, Boxcar, Moonstruck, Dilpasand, Gramercy Typewriter, Marga Schöller, Le Panier Gourmand, Maguchi Kazunari, TCDC, Mexico City: bibliotecacentral.unam.mx, bibliotecavasconcelos.gob.mx, estudiodiegorivera.bellasartes.gob.mx, looseblues.mx; 403/429 hos ca. 60 (hoteller, museer m.fl.).
+  - Ingen lenker oppdatert.
 - Fyll på data etter hvert som Pål kommer med steder og navneendringer, i alle byer.
 - SMAK.md: Pål kan gi en liste over hoteller de liker godt; legg dem inn som eksempler under Hoteller.
   Oppdater profilen når Pål setter ★ eller sier hva han liker.
