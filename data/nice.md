@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 43.6990, 7.2620
 zoom: 13
-oppdatert: 2026-11-01
+oppdatert: 2026-12-01
 tidssone: Europe/Paris
 ---
 
@@ -496,6 +496,21 @@ Liten restaurant der kokken også serverer. 247 Boulevard du Mont-Boron.
 
 Small restaurant where the chef also serves. 247 Boulevard du Mont-Boron.
 
+### Hely
+- sted: 43.70058, 7.28795
+- google: ChIJ1XeGpJjbzRIR8uXy5c66FCQ
+- nettside: https://www.instagram.com/hely.nice/
+- status: onskeliste
+- åpent: ti–on 12–14, to–lø 12–15 + 19–23
+- åpent-kilde: Google, des. 2026
+Le Port
+
+Liten kantine med naturvin og delikatessedisk, argentinsk kokk. Meny 28–34 €. 1 Avenue du Mont Alban.
+
+- en: Le Port
+
+Small canteen with natural wine and a deli counter, Argentine chef. Set menu €28–34. 1 Avenue du Mont Alban.
+
 ## Kaféer
 
 ### La Popote d'Ondine – Rue Gioffredo
@@ -741,6 +756,22 @@ Japansk. 14 Rue Emma et Philippe Tiranty.
 - en: Jean Médecin
 
 Japanese. 14 Rue Emma et Philippe Tiranty.
+
+### Maison Joia
+- sted: 43.69938, 7.27432
+- google: ChIJV9PujanRzRIRjt9anwOJMQY
+- nettside: https://www.maison-joia.com/
+- booking: https://widget.thefork.com/fr/eb03a557-e531-4b40-80b8-ad93d5b343c4
+- status: onskeliste
+- åpent: ma–lø 19–22
+- åpent-kilde: nettside, des. 2026
+Centre-ville
+
+Gastronomisk, med smaksmenyer (vegetarisk eller terre & mer) og chef's table. I det tidligere lokalet til Pure & V. 7 Rue du Lycée.
+
+- en: Centre-ville
+
+Fine dining with tasting menus (vegetable or land & sea) and a chef's table. In the former Pure & V premises. 7 Rue du Lycée.
 
 ## Kaféer
 
