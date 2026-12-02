@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 59.9180, 10.7400
 zoom: 13
-oppdatert: 2026-11-26
+oppdatert: 2026-12-02
 tidssone: Europe/Oslo
 ---
 
@@ -1225,6 +1225,17 @@ Tøyen
 Bakeri og kafé. Kjølberggata 21.
 - en: Tøyen
 Bakery and café. Kjølberggata 21.
+
+### Lille Oslo Kaffebrenneri
+- sted: 59.91904, 10.75746
+- google: ChIJ_-32r9BvQUYRg3tInzR-ESk
+- nettside: https://www.lilleoslokaffebrenneri.no/
+- åpent: ma–ti 07–18, on–fr 07–22, lø 10–22, sø 10–18
+- åpent-kilde: Google, des. 2026
+Grünerløkka
+Kafé og kaffebrenneri. Markveien 58.
+- en: Grünerløkka
+Café and coffee roastery. Markveien 58.
 
 ## Barer
 
