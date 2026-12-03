@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 19.4050, -99.1650
 zoom: 12
 oppdatert: 2026-11-08
+tidssone: America/Mexico_City
 ---
 
 
@@ -396,6 +397,8 @@ Specialty coffee with its own roastery. Zacatecas 180.
 - sted: 19.41809, -99.15936
 - google: ChIJX03s9zr_0YURHdcjFe9hbiE
 - nettside: http://limantour.tv/
+- åpent: ma–to 18–00, fr–lø 15–02, sø 15–00
+- åpent-kilde: nettside, des. 2026
 Roma Norte
 
 Byens kjente cocktailbar, jevnlig på World’s 50 Best Bars. Álvaro Obregón 106.
@@ -408,6 +411,8 @@ The city’s best-known cocktail bar, regularly on World’s 50 Best Bars. Álva
 - sted: 19.41691, -99.16546
 - google: ChIJRbtqqOX_0YURJkwQEFZd2cs
 - nettside: http://tlecan.com/
+- åpent: ma–sø 18–02
+- åpent-kilde: Google, des. 2026
 Roma Norte
 
 Liten mezcal-bar i kjelleren, med stearinlys. Álvaro Obregón 228.
@@ -420,6 +425,8 @@ Small candlelit basement mezcal bar. Álvaro Obregón 228.
 - sted: 19.41625, -99.16917
 - google: ChIJb0o-MkH_0YUReHcA77q4Mhc
 - nettside: https://laclandestina.mx/
+- åpent: ma–on 18.30–01, to–lø 18.30–02
+- åpent-kilde: Google, des. 2026
 Condesa
 
 Mezcalería med mezcal fra små produsenter, rett fra kanne. Álvaro Obregón 298.
@@ -691,6 +698,8 @@ Churros and hot chocolate since 1935, in the original blue-tiled shop on the Eje
 - sted: 19.42438, -99.16487
 - google: ChIJU_vg0kID0oUR37k2I3XazcM
 - nettside: http://www.handshake.bar/
+- åpent: ma–to 18–01, fr–lø 18–02, sø 18–00
+- åpent-kilde: Google, des. 2026
 Juárez
 
 Liten art deco-cocktailbar, kåret til verdens beste bar (World’s 50 Best Bars 2024). Bestill bord. Amberes 65.
@@ -703,6 +712,8 @@ Small art deco cocktail bar, named the world’s best bar (World’s 50 Best Bar
 - sted: 19.42702, -99.15567
 - google: ChIJxRZMnzb_0YURMVE1PsNPolo
 - nettside: http://hankypanky.mx/
+- åpent: ti–lø 17–02, sø 17–00
+- åpent-kilde: Google, des. 2026
 Juárez
 
 Skjult cocktailbar, inngang gjennom en taqueria; bestill på forhånd. Turín 52.
@@ -715,6 +726,8 @@ Hidden cocktail bar entered through a taquería; book ahead. Turín 52.
 - sted: 19.42324, -99.17436
 - google: ChIJwYwt2E7_0YURaoAbDk4_czo
 - nettside: https://www.fourseasons.com/mexico/dining/lounges/fifty_mils/
+- åpent: ma–on 12–01, to–lø 12–02, sø 12–01
+- åpent-kilde: Google, des. 2026
 Juárez
 
 Hotellbaren på Four Seasons, med gårdsrom; en av Latin-Amerikas beste barer. Paseo de la Reforma 500.
@@ -727,6 +740,8 @@ The Four Seasons hotel bar, opening onto the courtyard; one of Latin America’s
 - sted: 19.43473, -99.13956
 - google: ChIJJ3vOmSz50YURYFga67X4PAM
 - nettside: http://laoperabar.com/
+- åpent: ma–lø 13–23, sø 13–18
+- åpent-kilde: Google, des. 2026
 Centro Histórico
 
 Bar fra 1876 med mørkt treverk, båser og et kulehull i taket som Pancho Villa skal ha laget. Cinco de Mayo 10.

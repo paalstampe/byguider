@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 40.7400, -73.9850
 zoom: 12
 oppdatert: 2026-10-23
+tidssone: America/New_York
 ---
 
 <!--
@@ -119,6 +120,8 @@ Good classic-modern French-based cooking inside The Mark hotel, by star chef Jea
 - sted: 40.77449, -73.96332
 - google: ChIJEQ6D9pRYwokRS-qUAZyIb6k
 - nettside: https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/bemelmans-bar
+- åpent: ma 12–00, ti–to 12–00.30, fr–lø 12–01, sø 12–00
+- åpent-kilde: nettside, des. 2026
 Upper East Side
 
 Inne på The Carlyle.
@@ -632,6 +635,8 @@ Starbucks’ coffee roastery, next to Chelsea Market. 61 Ninth Avenue.
 - sted: 40.72592, -73.98465
 - google: ChIJKU1MNJ1ZwokRQ7eiWK511vI
 - nettside: https://www.deathandcompany.com/
+- åpent: ma–on 18–01, to–lø 18–02, sø 18–01
+- åpent-kilde: Google, des. 2026
 East Village
 
 Cocktailbar.
@@ -645,6 +650,8 @@ Cocktail bar.
 - google: ChIJMb9VKtRZwokROJ6W_ZVM-og
 - nettside: https://www.kabin.nyc/
 - status: onskeliste
+- åpent: ma–to 08–00, fr 08–01, lø 09–01
+- åpent-kilde: nettside, des. 2026
 Hudson Square
 
 Bar, Spring Street 300.
@@ -1149,6 +1156,8 @@ Italian gelato, 341 Fifth Avenue.
 - sted: 40.68459, -73.99214
 - google: ChIJD1nl_lBawokRmefauQpPr7Q
 - nettside: https://www.cloverclubny.com/
+- åpent: ma–to 16–00, fr 16–02, lø 12–02, sø 12–00
+- åpent-kilde: Google, des. 2026
 Cobble Hill
 
 Cocktailbar, Smith Street 210.

@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 13.7450, 100.5400
 zoom: 12.5
 oppdatert: 2026-10-28
+tidssone: Asia/Bangkok
 ---
 
 <!--
@@ -105,6 +106,8 @@ Thai-Chinese tasting menu in a 120-year-old shophouse.
 - sted: 13.73919, 100.50850
 - google: ChIJ95ecsjyZ4jARLm3_GznbJsc
 - nettside: https://www.opiumbarbangkok.com/
+- åpent: ma–ti 16–01, to–sø 16–01
+- åpent-kilde: nettside og Google, des. 2026
 Chinatown
 
 Takbar over Potong, i samme gamle butikkhus.
@@ -117,6 +120,8 @@ Rooftop bar above Potong, in the same old shophouse.
 - sted: 13.71204, 100.51034
 - google: ChIJLwlh74qZ4jARfZDqGK5qtE4
 - nettside: https://www.fourseasons.com/bangkok/dining/lounges/bkk-social-club/
+- åpent: ma–sø 17–00
+- åpent-kilde: Google, des. 2026
 Charoen Krung
 
 Cocktailbar på Four Seasons ved elva.

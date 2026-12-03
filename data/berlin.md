@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 52.5050, 13.3900
 zoom: 12
 oppdatert: 2026-11-04
+tidssone: Europe/Berlin
 ---
 
 <!--
@@ -232,6 +233,8 @@ Café and bakery near Rosenthaler Platz. Rosenthaler Straße 9.
 - google: ChIJt5AxG_9RqEcR4P2Ricm8tv8
 - nettside: http://www.an-einem-sonntag-im-august.de/
 - status: onskeliste
+- åpent: ma–to 15–02, fr–lø 13.30–03, sø 13–02
+- åpent-kilde: Google, des. 2026
 Kastanienallee
 
 Gammel Kastanienallee-bar med slitte møbler, øl og longdrinks – et sted for siste glass. Kastanienallee 103.
@@ -243,6 +246,8 @@ An old Kastanienallee bar with worn furniture, beer and long drinks – a place 
 - sted: 52.51216, 13.39206
 - google: ChIJ0b0eHkBRqEcRHMXQiCDjKnE
 - nettside: https://bellboyberlin.com/
+- åpent: ma–on 19–01, to–lø 18–02, sø 19–01
+- åpent-kilde: nettside, des. 2026
 Mitte
 
 Cocktailbar og restaurant nær Gendarmenmarkt. Anton-Wilhelm-Amo-Straße 30.
@@ -715,6 +720,8 @@ Roastery and café by Görlitzer Park, best known for its cheesecake. Reichenber
 - sted: 52.48818, 13.42986
 - google: ChIJMQDojRFPqEcRBpat7o3A57s
 - status: onskeliste
+- åpent: ti–lø 19–01, sø 19–00
+- åpent-kilde: Google, des. 2026
 Reuterkiez
 
 Cocktailbar i Weserstraße som The Infatuation (2025) trekker fram som noe annet enn resten av gata, og som er kåret til Tysklands beste bar. Weserstraße 208.
@@ -726,6 +733,8 @@ Cocktail bar on Weserstraße that The Infatuation (2025) singles out as differen
 - sted: 52.49462, 13.42968
 - google: ChIJaenH-rRPqEcRrcz4pOaXKcw
 - status: onskeliste
+- åpent: on–to 19–02, fr–lø 19–02.30
+- åpent-kilde: Google, des. 2026
 Kreuzberg
 
 Cocktailbar i Ohlauer Straße 37.
@@ -736,6 +745,8 @@ Cocktail bar at Ohlauer Straße 37.
 ### Ritchie
 - sted: 52.50139, 13.41856
 - google: ChIJ99HXXctPqEcR9us0USQXozc
+- åpent: ma–on 18–02, to 17–02, fr–lø 17–04, sø 17–02
+- åpent-kilde: Google, des. 2026
 Oranienstraße
 
 Cocktailbar i Oranienstraße 174.
@@ -748,6 +759,8 @@ Cocktail bar at Oranienstraße 174.
 - google: ChIJl_A_1q9PqEcRQglgqf_zUJk
 - nettside: https://nathanja-heinrich.de/
 - status: onskeliste
+- åpent: ma 11–01, ti–on 11–02, to 11–03, fr–lø 11–04, sø 11–01
+- åpent-kilde: nettside og Google, des. 2026
 Reuterkiez
 
 Bar med cocktailer og vin. Weichselstraße 44.
@@ -760,6 +773,8 @@ Bar with cocktails and wine. Weichselstraße 44.
 - google: ChIJ84OcmV1PqEcRP-99fakpAMk
 - nettside: https://www.honeylou.bar/
 - status: onskeliste
+- åpent: ti–to 19–01, fr–lø 19–02
+- åpent-kilde: nettside og Google, des. 2026
 Neukölln
 
 Bar i Anzengruberstraße 3.
@@ -1108,6 +1123,8 @@ Café in a former 1950s Shell petrol station, with the old canopy over the outdo
 - google: ChIJOwX4nEZQqEcRNZqMdesNSII
 - nettside: https://www.salut-berlin.de/
 - status: onskeliste
+- åpent: ma–on 18–01, to 18–01.30, fr–lø 18–02.30, sø 18–01
+- åpent-kilde: nettside, des. 2026
 Winterfeldtplatz
 
 Cocktailbar med klassikere fra 1920- og 30-tallet og art déco-fliser på fasaden. Goltzstraße 7.
@@ -1120,6 +1137,8 @@ Cocktail bar with classics from the 1920s and 30s and Art Deco tiles on the faç
 - google: ChIJn_Ul-vlQqEcRGSo1Dir8bSU
 - nettside: https://rumtrader.com/
 - status: onskeliste
+- åpent: ti–to 20.15–01, fr 20.15–02, lø 15–21
+- åpent-kilde: nettside og Google, des. 2026
 Ludwigkirchplatz
 
 Bitteliten cocktailbar med plass til en håndfull gjester. Bartenderen lager drinken etter hva man liker. Fasanenstraße 40.

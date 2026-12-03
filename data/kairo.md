@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 30.0450, 31.2450
 zoom: 12
 oppdatert: 2026-11-08
+tidssone: Africa/Cairo
 ---
 
 
@@ -226,6 +227,8 @@ Classic ice-cream parlour and patisserie. Mango or guava ice cream, and oriental
 - sted: 30.07072, 31.22234
 - google: ChIJa2LGePxAWBQR0JfgDGidtg8
 - nettside: http://www.crimsoncairo.com/
+- åpent: ma–on 08–00, to–fr 08–01, lø–sø 08–00
+- åpent-kilde: nettside, des. 2026
 Zamalek
 
 Takbar og grill på nordspissen av øya, med utsikt over Nilen. Cocktails ved solnedgang. 16 Kamal Al Tawil.
@@ -516,6 +519,8 @@ A patisserie from 1974 with queues out the door: oriental pastries, basbousa and
 ### Cap d’Or
 - sted: 30.05023, 31.24343
 - google: ChIJ_dUURL5AWBQR5Y5qGmDmzM8
+- åpent: ma–sø 11–03
+- åpent-kilde: Google, des. 2026
 Downtown
 
 Liten, gammel bar med messing, speil og Stella, en av de siste i sitt slag. Abdel Khalek Tharwat.

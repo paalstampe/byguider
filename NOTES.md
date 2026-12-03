@@ -24,6 +24,7 @@ Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
   med utløpt sertifikat, Sachi med nedlagt bookingside). Campobaja (Mexico City): domenet er parkert, nettsiden bør byttes.
 - 21.11.: Åpent-filteret skjuler stengte steder i stedet for å gråe dem ut (PR #134). Ingen andre steder gråes innhold ut.
 - 3.12.: Fem barer på ønskelista i London: 42, Artesian, Coburg Bar, The Connaught Bar og The Donovan Bar.
+- 3.12.: Alle barer (57, ni byer) har fått `åpent:`, fra nettsiden der den har tider, ellers Google. `tidssone:` lagt inn for Bangkok, Berlin, Kairo, Mexico City, New York og Tokyo.
 - 1.12.: Hely og Maison Joia lagt på ønskelista i Nice.
 - 24.11.: Lasarett Matbar (Oslo) flyttet fra ønskelista til restaurantene, uten ★.
 - 24.11.: blankt kart i Safari på Vibekes Mac (kom tilbake etter «Slett»). Årsak: `sw.js` lagret opake no-cors-svar fra CARTO for godt.
@@ -35,7 +36,7 @@ Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
 
 - Bookinglenker: Campobaja (Mexico City) har parkert domene som nettside; finn ny side eller Instagram. Faros (London) har utløpt
   sertifikat. Nye restauranter skal ha `booking:`; `.claude/finnbooking.py --by <by> --skriv` foreslår dem (sjekk filial i diffen).
-- Åpningstider: kaféer og barer i Oslo, deretter New York, Tokyo, Bangkok og de skjulte byene (sett `tidssone:` i frontmatter). Tidene bør sjekkes et par ganger
+- Åpningstider: kaféer i Oslo, deretter New York, Tokyo, Bangkok og de skjulte byene (barene er ferdige). Tidene bør sjekkes et par ganger
   i året (sommerstengt, nye tider); den halvårlige tidssjekken (15.3. og 15.9.) gjør det.
 - Gjøremål (Pål sa ja 5.11.): endre `oppstart.sh` i claude-oppsett så den i skyøkter tilbakestiller lokal `main` til
   origin/main når den har gått fra hverandre og ikke har egne commits som mangler på origin. 5.11. hadde skykopien

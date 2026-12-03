@@ -8,6 +8,7 @@ kicker-en: An opinionated guide
 senter: 35.6850, 139.7400
 zoom: 11.5
 oppdatert: 2026-10-26
+tidssone: Asia/Tokyo
 ---
 
 <!--
@@ -171,6 +172,8 @@ Coffee and nothing else, since 1948. Ginza 8-10-15.
 - sted: 35.67435, 139.76682
 - google: ChIJ54gkKbmLGGARI0pwvu9OezE
 - nettside: https://www.instagram.com/barpenguintokyo/
+- åpent: ma–fr 15–01, lø 15–00
+- åpent-kilde: Google, des. 2026
 Ginza
 
 Liten cocktailbar i kjelleren.
@@ -183,6 +186,8 @@ A small basement cocktail bar.
 - sted: 35.66977, 139.75952
 - google: ChIJyZF_ze6LGGARhd_Q5DpJyYk
 - nettside: https://www.apollo-bar.net/
+- åpent: ma–lø 17–00
+- åpent-kilde: Google, des. 2026
 Ginza
 
 Bar.
@@ -195,6 +200,8 @@ Bar.
 - sted: 35.68799, 139.76322
 - google: ChIJlbohVy2NGGARYM9c0wZX34I
 - nettside: https://www.fourseasons.com/otemachi/dining/restaurants/virtu/
+- åpent: ma–on 17–00, to–lø 17–00.30, sø 17–00
+- åpent-kilde: Google, des. 2026
 Otemachi
 
 Cocktailbar i Four Seasons Hotel Tokyo at Otemachi. Otemachi 1-2-1.
@@ -208,6 +215,8 @@ Cocktail bar in the Four Seasons Hotel Tokyo at Otemachi. Otemachi 1-2-1.
 - google: ChIJvbSR2e6LGGARMnnAkVibS-Q
 - nettside: https://maguchikazunari.jp/
 - status: onskeliste
+- åpent: ma–fr 14–00, lø–sø 13–17
+- åpent-kilde: Google, des. 2026
 Ginza
 
 Highball-bar. Ginza 7-3-13, 7. etasje.
@@ -469,6 +478,8 @@ Restaurant and bar with a terrace. Kita-Aoyama 3-11-7, 5th floor.
 - sted: 35.66424, 139.69923
 - google: ChIJB5cSL6-MGGARy54ZXakbYH4
 - nettside: https://sg-management.jp/
+- åpent: ma–sø 18–01
+- åpent-kilde: Google, des. 2026
 Shibuya
 
 Cocktailbar av bartenderen Shingo Gokan.
@@ -481,6 +492,8 @@ A cocktail bar by bartender Shingo Gokan.
 - sted: 35.68611, 139.69040
 - google: ChIJOXWXbz_zGGAR1HVgDHIj6GY
 - nettside: https://www.hyatt.com/park-hyatt/en-US/tyoph-park-hyatt-tokyo
+- åpent: ma–sø 17–00
+- åpent-kilde: Google, des. 2026
 Shinjuku
 
 Baren øverst i Park Hyatt, fra Lost in Translation.

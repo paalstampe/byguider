@@ -149,7 +149,7 @@ med tittelen som lenke (kan gjentas; uten kilde: «Artikkel: Tittel»).
 `- åpent: ti–to 17–23, fr–lø 17–01, sø 12–15 + 17–22` er ukens åpningstider (dagene ma ti on to fr lø sø;
 dager som ikke er nevnt er stengt; `17–01` går over midnatt, `16–` har ukjent stengetid; `midlertidig stengt`).
 `- åpent-kilde: nettside, nov. 2026` sier hvor de kommer fra og vises ikke. Nettsiden går foran Google, som ofte
-er utdatert. Foreløpig bare Oslos restauranter (nov. 2026).
+er utdatert. Restauranter i Oslo, London og Nice (nov. 2026) og barer i alle byer (des. 2026).
 
 `- status: onskeliste` merker et sted som ikke besøkt ennå (ønskeliste). Slike steder vises for alle
 (tidligere bare med `?onskeliste`, som nå ikke gjør noe), men bare i egen visning: knappen «Ønskeliste» / «Wishlist»

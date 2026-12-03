@@ -559,6 +559,8 @@ Lunch. 4 Rue Bonaparte.
 - sted: 43.69924, 7.28381
 - google: ChIJb5hW0yfbzRIRc9OxuKFcR9c
 - nettside: https://www.instagram.com/vibes.bar.nice/
+- åpent: ma–sø 17–00
+- åpent-kilde: Google, des. 2026
 Le Petit Marais
 
 Cocktailbar. 22 Rue François Guisol.
@@ -571,6 +573,8 @@ Cocktail bar. 22 Rue François Guisol.
 - sted: 43.69724, 7.28276
 - google: ChIJ83tK63XbzRIRh0IcqhKbdBc
 - nettside: https://rouge-restaurant.fr/
+- åpent: ma–sø 12–00
+- åpent-kilde: Google, des. 2026
 Le Port
 
 Vinbar ved havnen. 2 Rue de Foresta.

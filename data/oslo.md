@@ -1254,6 +1254,8 @@ Gastro bar in large premises, small but varied menu. The schnitzel is the favour
 - sted: 59.92389, 10.74048
 - google: ChIJVS-zcXpuQUYRskn1VIzlKfk
 - nettside: https://www.rouleuroslo.com/
+- åpent: ma–ti 16–00, on 16–01, to 14–01, fr–lø 14–02, sø 15–00
+- åpent-kilde: Google, des. 2026
 St. Hanshaugen
 Ullevålsveien 16A.
 - en: St. Hanshaugen
@@ -1263,6 +1265,8 @@ Ullevålsveien 16A.
 - sted: 59.92350, 10.74165
 - google: ChIJg9GPYnpuQUYRaVhrauOle-I
 - nettside: https://www.merkurbar.com/
+- åpent: ma–on 18–01, to 16–01, fr–lø 16–02.30, sø 18–01
+- åpent-kilde: Google, des. 2026
 St. Hanshaugen
 Bjerregaards gate 5A.
 - en: St. Hanshaugen
@@ -1271,6 +1275,8 @@ Bjerregaards gate 5A.
 ### Coffee & Cigarettes ★
 - sted: 59.91853, 10.74782
 - google: ChIJe90FDhlvQUYRZg5int9_5kM
+- åpent: ma–to 16–01, fr–sø 13–01
+- åpent-kilde: Google, des. 2026
 Fredensborg
 Fredensborgveien 22A.
 - en: Fredensborg
@@ -1280,6 +1286,8 @@ Fredensborgveien 22A.
 - sted: 59.91429, 10.75153
 - google: ChIJUyV7KGJuQUYRohEJQ-fnslw
 - nettside: https://www.himkok.no/
+- åpent: ma–on 17–00, to 17–02, fr–lø 15–02, sø 17–00
+- åpent-kilde: nettside, des. 2026
 Sentrum
 Cocktailbar og destilleri. Storgata 27.
 - en: Sentrum
@@ -1289,6 +1297,8 @@ Cocktail bar and distillery. Storgata 27.
 - sted: 59.91243, 10.74457
 - google: ChIJD_-Fb2pvQUYRjcMxOgNFm2c
 - nettside: https://www.svanenoslo.no/
+- åpent: ma–to 16–00.30, fr–lø 15–02, sø 17–00.30
+- åpent-kilde: nettside, des. 2026
 Sentrum
 Cocktailbar. Karl Johans gate 13.
 - en: Sentrum
@@ -1298,6 +1308,8 @@ Cocktail bar. Karl Johans gate 13.
 - sted: 59.91016, 10.70518
 - google: ChIJowC-3C1sQUYRkBX3jm6gIZI
 - nettside: https://kongenmarina.no/
+- åpent: ma–to 10–22, fr–lø 10–23, sø 10–22
+- åpent-kilde: nettside, des. 2026
 Frognerkilen
 Bar og restaurant ved sjøen. Frognerstranda 4.
 - en: Frognerkilen
@@ -1307,6 +1319,8 @@ Waterside bar and restaurant. Frognerstranda 4.
 - sted: 59.91473, 10.73656
 - google: ChIJ25upon1uQUYRStlYX9894vE
 - nettside: https://www.lasttrain.no/
+- åpent: ma–lø 15–03.30, sø 16–03.30
+- åpent-kilde: Google, des. 2026
 Sentrum
 Rockebar. Karl Johans gate 45.
 - en: Sentrum
@@ -1315,6 +1329,8 @@ Rock bar. Karl Johans gate 45.
 ### Oh Dear
 - sted: 59.91039, 10.72657
 - google: ChIJyTvW615vQUYREbvfKgiFNP4
+- åpent: ti–lø 16–01, sø 15–01
+- åpent-kilde: Google, des. 2026
 Aker Brygge
 Holmens gate 4.
 - en: Aker Brygge
@@ -1324,6 +1340,8 @@ Holmens gate 4.
 - sted: 59.91895, 10.75747
 - google: ChIJ2xki5mZuQUYRx7h4Nt9hxBE
 - nettside: https://www.territoriet.no/
+- åpent: ma–to 16–00.30, fr 15–00.30, lø–sø 12–00.30
+- åpent-kilde: nettside, des. 2026
 Grünerløkka
 Vinbar. Markveien 58.
 - en: Grünerløkka
@@ -1333,6 +1351,8 @@ Wine bar. Markveien 58.
 - sted: 59.91837, 10.75964
 - google: ChIJjR3ZamduQUYRuzVd_4CzUOo
 - nettside: https://www.bettola.no/
+- åpent: ma–on 16–00, to 16–01, fr–lø 16–02
+- åpent-kilde: nettside og Google, des. 2026
 Grünerløkka
 Cocktailbar. Trondheimsveien 2.
 - en: Grünerløkka
@@ -1341,6 +1361,8 @@ Cocktail bar. Trondheimsveien 2.
 ### Bar Boca
 - sted: 59.92524, 10.75938
 - google: ChIJqUdI5mhuQUYRPOB95OBV3G4
+- åpent: ma–ti 12–01, on–to 12–02, fr–lø 12–03, sø 12–01
+- åpent-kilde: Google, des. 2026
 Grünerløkka
 Liten cocktailbar. Thorvald Meyers gate 30.
 - en: Grünerløkka
@@ -1350,6 +1372,8 @@ Tiny cocktail bar. Thorvald Meyers gate 30.
 - sted: 59.91383, 10.74855
 - google: ChIJpYGSQ2JuQUYRytM9IcPrCoM
 - nettside: https://www.instagram.com/gamleskobutikken/
+- åpent: ti–to 15–01, fr–lø 15–03
+- åpent-kilde: Google, des. 2026
 Sentrum
 Bar. Torggata 9B.
 - en: Sentrum
@@ -1384,6 +1408,8 @@ Wine bar with snacks, small plates or a full menu. Hallings gate 1A.
 - google: ChIJx5CplGhuQUYRUEvs6DEgIao
 - nettside: https://www.chairoslo.no/
 - status: onskeliste
+- åpent: ma–ti 17–01, on–to 17–03, fr–lø 16–03, sø 17–01
+- åpent-kilde: Google, des. 2026
 Grünerløkka
 Bar. Thorvald Meyers gate 45.
 - en: Grünerløkka
@@ -1394,6 +1420,8 @@ Bar. Thorvald Meyers gate 45.
 - google: ChIJycdt8NdvQUYRqMjCQd-Alps
 - nettside: https://langtlangtborte.no/
 - status: onskeliste
+- åpent: ma–sø 14–01
+- åpent-kilde: Google, des. 2026
 Carl Berner
 Vinbar. Sinsenveien 6.
 - en: Carl Berner

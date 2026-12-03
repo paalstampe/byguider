@@ -1876,6 +1876,8 @@ Café, 33A Bruton Place. Also in Covent Garden, 90 Long Acre.
 - google: ChIJveWBSOgFdkgRLMYV-ybNYn8
 - nettside: https://gymkhanarestaurants.com/42-cocktail-lounge/
 - status: onskeliste
+- åpent: ma–on 17–00, to 17–01, fr–lø 17–02
+- åpent-kilde: Google, des. 2026
 Mayfair
 
 Cocktail-lounge fra folkene bak Gymkhana, Albemarle Street 42.
@@ -1889,6 +1891,8 @@ Cocktail lounge from the team behind Gymkhana, 42 Albemarle Street.
 - google: ChIJEx8Vq9UadkgRaPTTkQzdmmk
 - nettside: https://www.artesian-bar.co.uk/
 - status: onskeliste
+- åpent: ma–on 16–00, to–lø 16–01, sø 16–00
+- åpent-kilde: nettside, des. 2026
 Marylebone
 
 Cocktailbar på The Langham, Portland Place 1c.
@@ -1902,6 +1906,8 @@ Cocktail bar at The Langham, 1c Portland Place.
 - google: ChIJ7aY6n5sFdkgRPEfuBU-CbXU
 - nettside: https://www.instagram.com/hide_below/
 - status: onskeliste
+- åpent: ma–lø 14–00, sø 14–23
+- åpent-kilde: Google, des. 2026
 Mayfair
 
 Cocktailbar under Hide, Piccadilly 85.
@@ -1915,6 +1921,8 @@ Cocktail bar beneath Hide, 85 Piccadilly.
 - google: ChIJ1QYMxc4EdkgRAppTVYU8Vas
 - nettside: https://thebloomsburyclub.com/
 - status: onskeliste
+- åpent: ti–lø 17–01
+- åpent-kilde: Google, des. 2026
 Bloomsbury
 
 Cocktailbar i kjelleren på The Bloomsbury Hotel, Great Russell Street 16–22.
@@ -1928,6 +1936,8 @@ Cocktail bar in the basement of The Bloomsbury Hotel, 16–22 Great Russell Stre
 - google: ChIJN_yCHzUFdkgRlBeo8sbWA7g
 - nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/coburg-bar
 - status: onskeliste
+- åpent: ma–lø 09–01, sø 09–00
+- åpent-kilde: nettside, des. 2026
 Mayfair
 
 Den andre baren på The Connaught, Carlos Place 16.
@@ -1941,6 +1951,8 @@ The other bar at The Connaught, 16 Carlos Place.
 - google: ChIJ0aqjLCwFdkgRsvmYeG290jE
 - nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/connaught-bar
 - status: onskeliste
+- åpent: ma–lø 16–01
+- åpent-kilde: nettside, des. 2026
 Mayfair
 
 Hotellbar på The Connaught, kjent for martinitralla. Carlos Place 16.
@@ -1954,6 +1966,8 @@ Hotel bar at The Connaught, famous for its martini trolley. 16 Carlos Place.
 - google: ChIJPy_c8SkFdkgRamfYx4wZ6Xo
 - nettside: https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/dining/donovan-bar/
 - status: onskeliste
+- åpent: ma–on 16–00, to–fr 16–01, lø 12–01, sø 12–23
+- åpent-kilde: Google, des. 2026
 Mayfair
 
 Hotellbar på Brown's Hotel, Albemarle Street 33.
@@ -1967,6 +1981,8 @@ Hotel bar at Brown's Hotel, 33 Albemarle Street.
 - google: ChIJLds3OEkFdkgRcYk3My6S59o
 - nettside: https://www.dukeshotel.com/dukesbar.html
 - status: onskeliste
+- åpent: ma–lø 15–22.30
+- åpent-kilde: nettside, des. 2026
 St James's
 
 Hotellbar kjent for martiniene, St James's Place 35.
@@ -1980,6 +1996,8 @@ Hotel bar famous for its martinis, 35 St James's Place.
 - google: ChIJG-Xd464bdkgRSaZ3BJ42pA4
 - nettside: https://www.spacetalklondon.com/
 - status: onskeliste
+- åpent: ti–to 17–00, fr–lø 17–02, sø 17–23
+- åpent-kilde: Google, des. 2026
 Clerkenwell
 
 Lyttebar med vinyl og eget lydanlegg, St John Street 18–20.
@@ -2627,6 +2645,8 @@ Café, 4a–5a Perrin's Court.
 - google: ChIJ2Z0BJRYbdkgRLg6gh-bL9Xg
 - nettside: https://spiritland.com/
 - status: onskeliste
+- åpent: ma–to 09–23, fr 09–01, lø 10–01, sø 10–19
+- åpent-kilde: nettside, des. 2026
 King's Cross
 
 Lyttebar med vinyl og eget lydanlegg, kafé om dagen. Stable Street 9–10, ved Coal Drops Yard.
@@ -3556,6 +3576,8 @@ Railway-arch sourdough bakery milling its own grain. Tip from Anas. 396 Mentmore
 - google: ChIJKVm0rv4cdkgR8bD1JUr-SHY
 - nettside: https://www.107wine.co.uk/
 - status: onskeliste
+- åpent: ma 12–22, on–to 12–22, fr–lø 12–23, sø 12–22
+- åpent-kilde: Google, des. 2026
 Lower Clapton
 
 Vinbar, Lower Clapton Road 107.
