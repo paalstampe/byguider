@@ -1871,6 +1871,32 @@ Café, 33A Bruton Place. Also in Covent Garden, 90 Long Acre.
 
 ## Barer
 
+### 42
+- sted: 51.50849, -0.14147
+- google: ChIJveWBSOgFdkgRLMYV-ybNYn8
+- nettside: https://gymkhanarestaurants.com/42-cocktail-lounge/
+- status: onskeliste
+Mayfair
+
+Cocktail-lounge fra folkene bak Gymkhana, Albemarle Street 42.
+
+- en: Mayfair
+
+Cocktail lounge from the team behind Gymkhana, 42 Albemarle Street.
+
+### Artesian
+- sted: 51.51759, -0.14388
+- google: ChIJEx8Vq9UadkgRaPTTkQzdmmk
+- nettside: https://www.artesian-bar.co.uk/
+- status: onskeliste
+Marylebone
+
+Cocktailbar på The Langham, Portland Place 1c.
+
+- en: Marylebone
+
+Cocktail bar at The Langham, 1c Portland Place.
+
 ### Below
 - sted: 51.50619, -0.14444
 - google: ChIJ7aY6n5sFdkgRPEfuBU-CbXU
@@ -1896,6 +1922,45 @@ Cocktailbar i kjelleren på The Bloomsbury Hotel, Great Russell Street 16–22.
 - en: Bloomsbury
 
 Cocktail bar in the basement of The Bloomsbury Hotel, 16–22 Great Russell Street.
+
+### Coburg Bar
+- sted: 51.51030, -0.14968
+- google: ChIJN_yCHzUFdkgRlBeo8sbWA7g
+- nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/coburg-bar
+- status: onskeliste
+Mayfair
+
+Den andre baren på The Connaught, Carlos Place 16.
+
+- en: Mayfair
+
+The other bar at The Connaught, 16 Carlos Place.
+
+### The Connaught Bar
+- sted: 51.51018, -0.14969
+- google: ChIJ0aqjLCwFdkgRsvmYeG290jE
+- nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/connaught-bar
+- status: onskeliste
+Mayfair
+
+Hotellbar på The Connaught, kjent for martinitralla. Carlos Place 16.
+
+- en: Mayfair
+
+Hotel bar at The Connaught, famous for its martini trolley. 16 Carlos Place.
+
+### The Donovan Bar
+- sted: 51.50918, -0.14223
+- google: ChIJPy_c8SkFdkgRamfYx4wZ6Xo
+- nettside: https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/dining/donovan-bar/
+- status: onskeliste
+Mayfair
+
+Hotellbar på Brown's Hotel, Albemarle Street 33.
+
+- en: Mayfair
+
+Hotel bar at Brown's Hotel, 33 Albemarle Street.
 
 ### Dukes Bar
 - sted: 51.50554, -0.13969
