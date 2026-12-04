@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 59.9180, 10.7400
 zoom: 13
-oppdatert: 2026-12-02
+oppdatert: 2026-12-04
 tidssone: Europe/Oslo
 ---
 
@@ -969,13 +969,18 @@ Neo-filippinsk bistro. Hammersborggata 9.
 - en: Hammersborg
 Neo-Filipino bistro. Hammersborggata 9.
 
-### Vesle Nektar
-- sted: 59.91993, 10.74830
+### Manifesto
+- sted: 59.91561, 10.73806
+- google: ChIJv7H6wWNvQUYRC5m6HM5lsZI
+- nettside: https://restaurantmanifesto.no/
+- booking: https://booking.caspeco.net/no_manires01/13/activity-booking/experience-view?experienceView=true
 - status: onskeliste
-Fredensborg
-Lillesøsteren til Nektar, i Arnos gamle lokaler et lite stykke bortenfor. Åpner etter planen innen 1. desember 2026. Fredensborgveien 30B.
-- en: Fredensborg
-Nektar's little sister, in Arno's former premises a few steps along the street. Due to open by 1 December 2026. Fredensborgveien 30B.
+- åpent: ti–fr 17.30–00, lø 13–00
+- åpent-kilde: Google, des. 2026
+Sentrum
+Carlos de Medeiros (Bar Amour) går for to Michelin-stjerner: nordisk fine dining med innslag av portugisisk og afrikansk mat. 14 retter for 1850 kroner, eget tilbud for de under 30. Kristian IVs gate 15a.
+- en: Sentrum
+Carlos de Medeiros (Bar Amour) is aiming for two Michelin stars: Nordic fine dining with Portuguese and African touches. 14 courses for NOK 1,850, with a special offer for under-30s. Kristian IVs gate 15a.
 
 ### Way Down South
 - sted: 59.91897, 10.75508
@@ -1183,6 +1188,16 @@ St. Hanshaugen
 Kaffebar. Ullevålsveien 47.
 - en: St. Hanshaugen
 Coffee bar. Ullevålsveien 47.
+
+### Vesle Nektar
+- sted: 59.91993, 10.74830
+- status: onskeliste
+- åpent: on–lø 11–
+- åpent-kilde: Aftenposten, des. 2026
+Fredensborg
+Lillesøsteren til Nektar, i Arnos gamle lokaler et lite stykke bortenfor. Åpent på dagtid med kaffe, kake og sandwich; etter hvert også delikatessebutikk med alt fra kraft til brød. Fredensborgveien 30B.
+- en: Fredensborg
+Nektar's little sister, in Arno's former premises a few steps along the street. Open in the daytime for coffee, cake and sandwiches; a deli selling everything from stock to bread is on the way. Fredensborgveien 30B.
 
 ### Ugly Duckling
 - sted: 59.91646, 10.75251
