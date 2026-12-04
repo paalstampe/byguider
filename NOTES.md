@@ -8,7 +8,7 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
 
-- Live på https://stam.pe/byguider/ med seks byer: London (309 oppføringer, 145 på ønskelista), Oslo (133, 23), New York (94, 2),
+- Live på https://stam.pe/byguider/ med seks byer: London (309 oppføringer, 140 på ønskelista), Oslo (133, 23), New York (94, 2),
   Nice (80, 8), Tokyo (86, 7), Bangkok (40, 4). Skjulte byer (`"skjult": true`): Berlin, Mexico City, Kairo og Luxor.
 - Appen er i hovedsak ferdig: MapLibre med papirpalett og mørk modus, nabolag med presise omriss, kjerne og gater,
   flyttbar infoboks, gåturer, ønskeliste, «Nær meg», «Veibeskrivelse», «Del» med delingsside per sted, offline-lagring,
@@ -23,7 +23,7 @@ Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
   Uten: steder som bare tar walk-in, bare har Instagram/Facebook, eller der lenken ikke kunne finnes (bl.a. Faros
   med utløpt sertifikat, Sachi med nedlagt bookingside). Campobaja (Mexico City): domenet er parkert, nettsiden bør byttes.
 - 21.11.: Åpent-filteret skjuler stengte steder i stedet for å gråe dem ut (PR #134). Ingen andre steder gråes innhold ut.
-- 3.12.: Fem barer på ønskelista i London: 42, Artesian, Coburg Bar, The Connaught Bar og The Donovan Bar.
+- 3.12.: Fem barer i hovedlista i London: 42, Artesian, Coburg Bar, The Connaught Bar og The Donovan Bar.
 - 3.12.: Alle barer (57, ni byer) har fått `åpent:`, fra nettsiden der den har tider, ellers Google. `tidssone:` lagt inn for Bangkok, Berlin, Kairo, Mexico City, New York og Tokyo.
 - 1.12.: Hely og Maison Joia lagt på ønskelista i Nice.
 - 24.11.: Lasarett Matbar (Oslo) flyttet fra ønskelista til restaurantene, uten ★.

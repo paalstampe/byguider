@@ -1875,7 +1875,6 @@ Café, 33A Bruton Place. Also in Covent Garden, 90 Long Acre.
 - sted: 51.50849, -0.14147
 - google: ChIJveWBSOgFdkgRLMYV-ybNYn8
 - nettside: https://gymkhanarestaurants.com/42-cocktail-lounge/
-- status: onskeliste
 - åpent: ma–on 17–00, to 17–01, fr–lø 17–02
 - åpent-kilde: Google, des. 2026
 Mayfair
@@ -1890,7 +1889,6 @@ Cocktail lounge from the team behind Gymkhana, 42 Albemarle Street.
 - sted: 51.51759, -0.14388
 - google: ChIJEx8Vq9UadkgRaPTTkQzdmmk
 - nettside: https://www.artesian-bar.co.uk/
-- status: onskeliste
 - åpent: ma–on 16–00, to–lø 16–01, sø 16–00
 - åpent-kilde: nettside, des. 2026
 Marylebone
@@ -1935,7 +1933,6 @@ Cocktail bar in the basement of The Bloomsbury Hotel, 16–22 Great Russell Stre
 - sted: 51.51030, -0.14968
 - google: ChIJN_yCHzUFdkgRlBeo8sbWA7g
 - nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/coburg-bar
-- status: onskeliste
 - åpent: ma–lø 09–01, sø 09–00
 - åpent-kilde: nettside, des. 2026
 Mayfair
@@ -1950,7 +1947,6 @@ The other bar at The Connaught, 16 Carlos Place.
 - sted: 51.51018, -0.14969
 - google: ChIJ0aqjLCwFdkgRsvmYeG290jE
 - nettside: https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/connaught-bar
-- status: onskeliste
 - åpent: ma–lø 16–01
 - åpent-kilde: nettside, des. 2026
 Mayfair
@@ -1965,7 +1961,6 @@ Hotel bar at The Connaught, famous for its martini trolley. 16 Carlos Place.
 - sted: 51.50918, -0.14223
 - google: ChIJPy_c8SkFdkgRamfYx4wZ6Xo
 - nettside: https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/dining/donovan-bar/
-- status: onskeliste
 - åpent: ma–on 16–00, to–fr 16–01, lø 12–01, sø 12–23
 - åpent-kilde: Google, des. 2026
 Mayfair
