@@ -288,6 +288,21 @@ Japansk izakaya der Soba Totto lå.
 
 Japanese izakaya where Soba Totto used to be.
 
+### The Polo Bar
+- sted: 40.76155, -73.97440
+- google: ChIJY2_4VvpYwokRXjgsYKtUXOU
+- nettside: https://www.ralphlauren.com/global-polo-bar
+- status: onskeliste
+- åpent: ma–lø 17–22.30, sø 17–22
+- åpent-kilde: nettside og Google, des. 2026
+Midtown
+
+Ralph Laurens restaurant, klassisk amerikansk i klubbstil. Bord bestilles bare på telefon (212 207 8562), inntil en måned i forveien. East 55th Street 1.
+
+- en: Midtown
+
+Ralph Lauren’s restaurant, classic American in a clubby setting. Reservations by phone only (212 207 8562), up to a month ahead. 1 East 55th Street.
+
 ## Verdt en omvei
 
 ### Grand Central Terminal
@@ -590,6 +605,22 @@ Veldig autentisk, halvjålete klassisk italiensk. Supert til lunsj også. Vår f
 - en: SoHo
 
 Very authentic, slightly posh classic Italian. Great for lunch too. Our favourite is the one on Madison Ave.
+
+### 4 Charles Prime Rib
+- sted: 40.73514, -74.00065
+- google: ChIJ-7AOKpRZwokRMq0XnG_eehU
+- nettside: https://nycprimerib.com/
+- booking: https://resy.com/cities/new-york-ny/venues/4-charles-prime-rib
+- status: onskeliste
+- åpent: ma–to 16–23.30, fr 12–23.30, lø 11–23.30, sø 11–22
+- åpent-kilde: Google, des. 2026
+West Village
+
+Liten steakhouse i supper club-stil i en brownstone: prime rib, biff og burger. Charles Street 4.
+
+- en: West Village
+
+Small supper-club-style steakhouse in a brownstone: prime rib, steak and burger. 4 Charles Street.
 
 ## Kaféer
 
