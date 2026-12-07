@@ -247,7 +247,7 @@ Indisk, Albemarle Street 42.
 
 Indian, 42 Albemarle Street.
 
-### Lilibet's ★
+### Lilibet's
 - sted: 51.51048, -0.14457
 - google: ChIJT9u6kt0FdkgR4bjKKXEeIbg
 - nettside: https://www.lilibetsrestaurant.com/
