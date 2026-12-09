@@ -2606,6 +2606,22 @@ Liten vinbar med egen charcuteri. Tips fra Anas. Newington Green 57.
 
 Small wine bar with its own charcuterie. Tip from Anas. 57 Newington Green.
 
+### Corrochio's
+- sted: 51.55267, -0.07464
+- google: ChIJuVb3Nf4ddkgRsLKQYx8o44c
+- nettside: https://corrochios.com/
+- booking: https://www.sevenrooms.com/explore/corrochiosrestaurant/reservations/create/search/
+- status: onskeliste
+- åpent: ti–to 18–22, fr 18–22.30, lø 12–15.30 + 18–22.30, sø 12–16 + 17–20
+- åpent-kilde: Google, des. 2026
+Dalston
+
+Meksikansk fra Guadalajara, eid av en kokk derfra. Fra Time Out. Stoke Newington Road 70–74.
+
+- en: Dalston
+
+Mexican from Guadalajara, owned by a chef from there. From Time Out. 70–74 Stoke Newington Road.
+
 ## Kaféer
 
 ### The Spence Bakery
