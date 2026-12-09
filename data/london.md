@@ -2169,22 +2169,6 @@ Martinibar og middelhavsrestaurant på The Leonard, Seymour Street 13. Åpnet ju
 Martini bar and Mediterranean restaurant at The Leonard, 13 Seymour Street. Opened June 2026.
 
 
-### Murder Inc.
-- sted: 51.51667, -0.13260
-- google: ChIJp4m5CAkbdkgRp1w5kJjZk5k
-- nettside: http://www.murderinclondon.com/
-- status: onskeliste
-- åpent: ma–to 17–00, fr–lø 17–02
-- åpent-kilde: Google, des. 2026
-Fitzrovia
-
-Kjellerbar med gode cocktailer og høy stemning til sent, Hanway Street 36. Fast på listen over Storbritannias 50 beste cocktailbarer.
-
-- en: Fitzrovia
-
-Basement bar with good cocktails and a lively crowd until late, 36 Hanway Street. A regular on the UK's Top 50 Cocktail Bars.
-
-
 ### The Parlour at Marylebone
 - sted: 51.51481, -0.15857
 - google: ChIJxZVZVTMFdkgRCeNDuy7hibQ
