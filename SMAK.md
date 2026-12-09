@@ -61,6 +61,8 @@ Favorittene er små og avgrensede — én gate eller noen kvartaler — ikke hel
 - **Ett mesterlig enkeltfag**: ramen (Hrímnir), pizza (Zio, Bronx, John's of Bleecker Street), grill (Norum),
   sushi (Sushi Sugawara), yakitori (Birdland), mapo tofu, thaikarri (Charmgang), banh mi.
 - **Moderne, ujålete og god stemning** for det lokale kjøkkenet: Oxomoco, La Esquina, Danji, Pao.
+- **Meksikansk utenfor Mexico** må være genuint. London (des. 2026): Cavita og Santo Remedio «ikke genuine eller gode nok»;
+  KOL «bra, men jålete». Det moderne, pyntede meksikanske kjøkkenet treffer ikke; let heller etter enkle steder drevet av meksikanere.
 - Bredt prisspenn, men aldri middelmådig. Det lokale kjøkkenet i byen skal være med (izakaya i Tokyo,
   niçoise i Nice, thai i Bangkok).
 - Notat: område, kjøkken og adresse; Påls egne ord når han har dem («Supert til lunsj også»).
