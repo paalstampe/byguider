@@ -1899,6 +1899,54 @@ Cocktailbar på The Langham, Portland Place 1c.
 
 Cocktail bar at The Langham, 1c Portland Place.
 
+### Bar Américain
+- sted: 51.51075, -0.13559
+- google: ChIJ-z-BbNQEdkgRuyoew25dAFI
+- nettside: https://www.brasseriezedel.com/bar-americain/
+- status: onskeliste
+- åpent: ma–to 16–23.30, fr 15–23.30, lø 14–23.30, sø 15–22.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+Art deco-bar i kjelleren under Brasserie Zédel, Sherwood Street 20. Klassiske cocktailer i et rom fra 1930-tallet.
+
+- en: Soho
+
+Art deco bar in the basement beneath Brasserie Zédel, 20 Sherwood Street. Classic cocktails in a 1930s room.
+
+
+### Bar Crispin
+- sted: 51.51291, -0.13954
+- google: ChIJE6-tG_gFdkgRkfw9f0Ruknc
+- nettside: https://www.crispinlondon.com/bar-crispin
+- status: onskeliste
+- åpent: ma–lø 12–23, sø 13–21
+- åpent-kilde: Google, des. 2026
+Soho
+
+Liten vinbar med naturvin og småretter, Kingly Street 19.
+
+- en: Soho
+
+Small wine bar with natural wine and small plates, 19 Kingly Street.
+
+
+### Bar Termini
+- sted: 51.51368, -0.12980
+- google: ChIJ7zNxmNIEdkgR-59PV4KAVhg
+- nettside: https://bar-termini-soho.com/
+- status: onskeliste
+- åpent: ma–to 10–23.30, fr–lø 10–01, sø 11–22.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+Bitteliten italiensk bar fra Tony Conigliaro, Old Compton Street 7. Espresso om dagen, negroni om kvelden.
+
+- en: Soho
+
+Tiny Italian bar from Tony Conigliaro, 7 Old Compton Street. Espresso by day, negronis by night.
+
+
 ### Below
 - sted: 51.50619, -0.14444
 - google: ChIJ7aY6n5sFdkgRPEfuBU-CbXU
@@ -1986,6 +2034,182 @@ Hotellbar kjent for martiniene, St James's Place 35.
 
 Hotel bar famous for its martinis, 35 St James's Place.
 
+### The French House
+- sted: 51.51275, -0.13173
+- google: ChIJBUj2-9IEdkgRmSNxHI1mals
+- nettside: https://www.frenchhousesoho.com/
+- status: onskeliste
+- åpent: ma–sø 12–23
+- åpent-kilde: Google, des. 2026
+Soho
+
+Gammel bohemsk pub, Dean Street 49. Øl bare i halvpint, mye vin og champagne. De Gaulles franskmenn holdt til her under krigen.
+
+- en: Soho
+
+Old bohemian pub, 49 Dean Street. Beer only in half pints, plenty of wine and champagne. De Gaulle's Free French met here during the war.
+
+
+### The Fumoir
+- sted: 51.51265, -0.14787
+- google: ChIJbSh7iywFdkgRCkAyw8lugko
+- nettside: https://www.maybourne.com/en/hotels/claridges/restaurants-bars/the-fumoir
+- status: onskeliste
+- åpent: ma–lø 12–01, sø 12–00
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Liten art deco-bar i Claridge's, Brook Street. Mørkt, intimt og 1930-talls, med Lalique-glass bak baren.
+
+- en: Mayfair
+
+Small art deco bar at Claridge's, Brook Street. Dark, intimate and 1930s, with Lalique glass behind the bar.
+
+
+### Kamara
+- sted: 51.51384, -0.13664
+- google: ChIJxaji2ZUFdkgRn98mAuKgjCY
+- nettside: https://www.brothermarcus.co.uk/kamarabar/
+- status: onskeliste
+- åpent: ti–on 17–23.30, to 17–00, fr–lø 17–01.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+Ny, eksperimentell cocktailbar med greske smaker fra folkene bak Brother Marcus, Poland Street 58. Drinker laget av blant annet brød, smør og tomat.
+
+- en: Soho
+
+New experimental cocktail bar with Greek flavours from the team behind Brother Marcus, 58 Poland Street. Drinks made from bread, butter and tomato, among other things.
+
+
+### Kwãnt Mayfair
+- sted: 51.50718, -0.14332
+- google: ChIJ1x7C-XsFdkgRODpYDs4BDUA
+- nettside: https://kwantmayfair.com/
+- status: onskeliste
+- åpent: ma–lø 17–01, sø 17–23
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Kjellerbar fra Erik Lorincz (tidligere American Bar på The Savoy), Stratton Street 52. Tropisk og frodig, med oppfinnsomme cocktailer. Nr. 40 på Europe's 50 Best Bars 2026.
+
+- en: Mayfair
+
+Basement bar from Erik Lorincz (formerly of the American Bar at The Savoy), 52 Stratton Street. Lush and tropical, with inventive cocktails. No. 40 on Europe's 50 Best Bars 2026.
+
+
+### Le Magritte
+- sted: 51.51290, -0.15235
+- google: ChIJ3ZgqYy0FdkgRqi0G2JBcCgk
+- nettside: https://thebeaumont.com/dining/le-magritte/
+- status: onskeliste
+- åpent: ma–lø 11–23.45, sø 11–22.45
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Amerikansk bar i 1920-tallsstil på The Beaumont, Balderton Street 8. Mørkt tre, skinn, bourbon og klassikere. Bare drop-in.
+
+- en: Mayfair
+
+1920s-style American bar at The Beaumont, 8 Balderton Street. Dark wood, leather, bourbon and classics. Walk-in only.
+
+
+### The Parlour at Marylebone
+- sted: 51.51481, -0.15857
+- google: ChIJxZVZVTMFdkgRCeNDuy7hibQ
+- nettside: https://thezetter.com/marylebone/parlour/
+- status: onskeliste
+- åpent: ma–fr 07.30–23, lø–sø 08–22.30
+- åpent-kilde: Google, des. 2026
+Marylebone
+
+Salongbar i The Zetter Marylebone (tidligere Seymour's Parlour), Seymour Street 28–30. Peis, malerier og klassiske cocktailer i en georgiansk salong.
+
+- en: Marylebone
+
+Drawing-room bar at The Zetter Marylebone (formerly Seymour's Parlour), 28–30 Seymour Street. Fireplace, paintings and classic cocktails in a Georgian drawing room.
+
+
+### Punch Room
+- sted: 51.51682, -0.13619
+- google: ChIJl43wbCsbdkgRbQWe5tzXWjA
+- nettside: https://www.editionhotels.com/london/restaurants-and-bars/punch-room/
+- status: onskeliste
+- åpent: ti–lø 17–00.30
+- åpent-kilde: Google, des. 2026
+Fitzrovia
+
+Lite, panelt rom på The London EDITION, Berners Street 10. Punsj i bolle, som i en herreklubb.
+
+- en: Fitzrovia
+
+Small wood-panelled room at The London EDITION, 10 Berners Street. Punch by the bowl, gentlemen's-club style.
+
+
+### The Remedy
+- sted: 51.52328, -0.14195
+- google: ChIJaVbeztcadkgRhsJ-SHBP-p4
+- nettside: http://www.theremedylondon.com/
+- status: onskeliste
+- åpent: ti–lø 16–00
+- åpent-kilde: Google, des. 2026
+Fitzrovia
+
+Nabolagsvinbar med småretter og vin fra små produsenter, Cleveland Street 124.
+
+- en: Fitzrovia
+
+Neighbourhood wine bar with small plates and wine from small producers, 124 Cleveland Street.
+
+
+### The Rivoli Bar
+- sted: 51.50697, -0.14142
+- google: ChIJV8gP0ykFdkgR0sDGzO2m6XY
+- nettside: https://www.theritzlondon.com/dine-with-us/rivoli-bar/
+- status: onskeliste
+- åpent: ma–sø 11.30–00
+- åpent-kilde: Google, des. 2026
+St James's
+
+Art deco-bar på The Ritz, Piccadilly 150. Lite, forgylt og gammeldags, formet som en salong på Orientekspressen.
+
+- en: St James's
+
+Art deco bar at The Ritz, 150 Piccadilly. Small, gilded and old-fashioned, modelled on a lounge on the Orient Express.
+
+
+### Scarfes Bar
+- sted: 51.51763, -0.11806
+- google: ChIJi-8-gTUbdkgRlnM1J18fB24
+- nettside: https://www.rosewoodhotels.com/en/london/dining/scarfes-bar
+- status: onskeliste
+- åpent: ma–sø 16–00
+- åpent-kilde: Google, des. 2026
+Holborn
+
+Klubbaktig bar på Rosewood London, High Holborn 252. Peis, bokhyller, karikaturer av Gerald Scarfe, whisky og livejazz.
+
+- en: Holborn
+
+Clubby bar at Rosewood London, 252 High Holborn. Fireplace, bookshelves, Gerald Scarfe caricatures, whisky and live jazz.
+
+
+### SOMA Soho
+- sted: 51.51078, -0.13523
+- google: ChIJk-Pwqj8FdkgRsRgIlFZ8FNU
+- nettside: https://soma.london/soho/
+- status: onskeliste
+- åpent: ma–ti 17–01, on–to 17–02, fr–lø 17–03, sø 16–22.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+Mørk kjellerbar med eksperimentelle cocktailer, Denman Street 14. Åpen sent.
+
+- en: Soho
+
+Dark basement bar with experimental cocktails, 14 Denman Street. Open late.
+
+
 ### Space Talk
 - sted: 51.52024, -0.10161
 - google: ChIJG-Xd464bdkgRSaZ3BJ42pA4
@@ -2000,6 +2224,69 @@ Lyttebar med vinyl og eget lydanlegg, St John Street 18–20.
 - en: Clerkenwell
 
 Listening bar with vinyl and a bespoke sound system, 18–20 St John Street.
+
+### Swift Soho
+- sted: 51.51374, -0.13001
+- google: ChIJGa3wvNIEdkgRN1HW-os2NzY
+- nettside: https://www.soho.barswift.com/
+- status: onskeliste
+- åpent: ma–lø 15–00, sø 15–22.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+To barer i ett, Old Compton Street 12: aperitiff og Irish coffee oppe, whiskybar med over 250 flasker i kjelleren.
+
+- en: Soho
+
+Two bars in one, 12 Old Compton Street: aperitifs and Irish coffee upstairs, a whisky bar with over 250 bottles in the basement.
+
+
+### Three Sheets Soho
+- sted: 51.51475, -0.13096
+- google: ChIJxZHPBAAFdkgR-HXCu1vnNQM
+- nettside: https://www.threesheets-bar.com/
+- status: onskeliste
+- åpent: ma–to 16–23.30, fr 16–00, lø 15–00, sø 16–22.30
+- åpent-kilde: Google, des. 2026
+Soho
+
+Brødrene Vennings andre Three Sheets (originalen er i Dalston), Manette Street 13. Enkle, presise og nyskapende cocktailer. På Time Outs liste over byens beste cocktailbarer.
+
+- en: Soho
+
+The Venning brothers' second Three Sheets (the original is in Dalston), 13 Manette Street. Simple, precise and inventive cocktails. On Time Out's list of the city's best cocktail bars.
+
+
+### Vesper Bar
+- sted: 51.50703, -0.15248
+- google: ChIJhWnYKi4FdkgRakhsnCKDjME
+- nettside: https://www.dorchestercollection.com/london/the-dorchester/dining/vesper-bar
+- status: onskeliste
+- åpent: ma–sø 12–01
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Hotellbaren på The Dorchester, Park Lane. Oppkalt etter James Bonds martini; klassisk og elegant.
+
+- en: Mayfair
+
+The bar at The Dorchester, Park Lane. Named after James Bond's martini; classic and elegant.
+
+
+### Waeska
+- sted: 51.51757, -0.13546
+- google: ChIJcQv_gSsbdkgRWP--fllucNI
+- nettside: https://themandrake.com/waeska-bar/
+- status: onskeliste
+- åpent: ma–ti 12–23, on 12–00, to–lø 12–01, sø 12–22
+- åpent-kilde: Google, des. 2026
+Fitzrovia
+
+Teatralsk bar på The Mandrake, Newman Street 20–21. Mørk og frodig, med eksperimentelle cocktailer.
+
+- en: Fitzrovia
+
+Theatrical bar at The Mandrake, 20–21 Newman Street. Dark and lush, with experimental cocktails.
 
 ## Jazzklubber
 
