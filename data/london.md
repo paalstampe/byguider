@@ -1537,7 +1537,8 @@ Thai i Bangkok-Chinatown-stil, med mat til sent. Tips fra Anas. Rupert Street 30
 Bangkok Chinatown-style Thai, serving late. Tip from Anas. 30 Rupert Street.
 
 ### Portland
-- sted: 51.51978, -0.14280
+- sted: 51.51979, -0.14273
+- google: ChIJUQmz3dUadkgRGnD2W-pGoFM
 - nettside: https://portlandrestaurant.co.uk/
 - booking: https://www.opentable.co.uk/portland-restaurant-reservations-london?restref=105636&lang=en-GB
 - status: onskeliste
@@ -1961,7 +1962,8 @@ Liten vinbar med naturvin og småretter, Kingly Street 19.
 Small wine bar with natural wine and small plates, 19 Kingly Street.
 
 ### Bar Finch
-- sted: 51.51080, -0.14171
+- sted: 51.51068, -0.14161
+- google: ChIJk7mj86oFdkgR5QI68boGBhE
 - nettside: https://barfinch.com/
 - booking: https://www.sevenrooms.com/explore/barfinch/reservations/create/search/
 - status: onskeliste
@@ -4432,11 +4434,13 @@ Fransk, Kensington Park Road 184A.
 French, 184A Kensington Park Road.
 
 ### Empire Empire
-- sted: 51.51795, -0.20361
+- sted: 51.51797, -0.20356
+- google: ChIJYZTHoCgRdkgResU548KLYtU
+- nettside: https://empire-empire.restaurant/
 - booking: https://www.opentable.co.uk/r/empire-empire-london
 - status: onskeliste
-- åpent: ti–to 12–15 + 17–22, fr–lø 12–22, sø 12–21
-- åpent-kilde: OpenTable, des. 2026
+- åpent: ma 17–23.30, ti–fr 12–15 + 17–23.30, lø 12–23.30, sø 12–22
+- åpent-kilde: nettside, des. 2026
 Notting Hill
 
 Punjabi og nordvestindisk fra folkene bak Gunpowder. I Michelinguiden. All Saints Road 16.
