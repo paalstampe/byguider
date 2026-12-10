@@ -1536,6 +1536,21 @@ Thai i Bangkok-Chinatown-stil, med mat til sent. Tips fra Anas. Rupert Street 30
 
 Bangkok Chinatown-style Thai, serving late. Tip from Anas. 30 Rupert Street.
 
+### Portland
+- sted: 51.51978, -0.14280
+- nettside: https://portlandrestaurant.co.uk/
+- booking: https://www.opentable.co.uk/portland-restaurant-reservations-london?restref=105636&lang=en-GB
+- status: onskeliste
+- åpent: ti–lø 12–14.15 + 17.30–21.30
+- åpent-kilde: nettside, des. 2026
+Fitzrovia
+
+Moderne britisk fine dining med én Michelin-stjerne siden 2015, uten duker og cloches. Søster til Clipstone og The Quality Chop House. Great Portland Street 113.
+
+- en: Fitzrovia
+
+Modern British fine dining with a Michelin star since 2015, without tablecloths or cloches. Sister to Clipstone and The Quality Chop House. 113 Great Portland Street.
+
 ### Dinner by Heston Blumenthal
 - sted: 51.50216, -0.15996
 - google: ChIJRzX0mDkFdkgR-qAx8kL982A
@@ -1944,6 +1959,21 @@ Liten vinbar med naturvin og småretter, Kingly Street 19.
 - en: Soho
 
 Small wine bar with natural wine and small plates, 19 Kingly Street.
+
+### Bar Finch
+- sted: 51.51080, -0.14171
+- nettside: https://barfinch.com/
+- booking: https://www.sevenrooms.com/explore/barfinch/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 12–23
+- åpent-kilde: nettside og Difford's Guide, des. 2026
+Mayfair
+
+Aperitivo- og cocktailbar med restaurant, åpnet 2026. Klassiske og glemte cocktailer, bistromat. Cork Street 31.
+
+- en: Mayfair
+
+Aperitivo and cocktail bar with a restaurant, opened 2026. Classic and forgotten cocktails, bistro food. 31 Cork Street.
 
 ### Bar Termini
 - sted: 51.51368, -0.12980
@@ -2725,7 +2755,6 @@ Interiors and gifts, 57 Lamb's Conduit Street.
 - sted: 51.51846, -0.12420
 - google: ChIJLRTgsUQbdkgROdLFxHlO098
 - nettside: https://www.presentandcorrect.com/
-- status: onskeliste
 Bloomsbury
 
 Skrivesaker og kontorting, Bury Place 12.
@@ -4401,6 +4430,20 @@ Fransk, Kensington Park Road 184A.
 - en: Notting Hill
 
 French, 184A Kensington Park Road.
+
+### Empire Empire
+- sted: 51.51795, -0.20361
+- booking: https://www.opentable.co.uk/r/empire-empire-london
+- status: onskeliste
+- åpent: ti–to 12–15 + 17–22, fr–lø 12–22, sø 12–21
+- åpent-kilde: OpenTable, des. 2026
+Notting Hill
+
+Punjabi og nordvestindisk fra folkene bak Gunpowder. I Michelinguiden. All Saints Road 16.
+
+- en: Notting Hill
+
+Punjabi and northwest Indian from the team behind Gunpowder. In the Michelin Guide. 16 All Saints Road.
 
 ## Kaféer
 
