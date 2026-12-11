@@ -3517,6 +3517,23 @@ Lite bakeri med kouign amann og surdeigsbrød. Tips fra Anas. Battersea Rise 4�
 
 Small bakery for kouign amann and sourdough. Tip from Anas. 4–6a Battersea Rise.
 
+## Barer
+
+### Lyaness
+- sted: 51.50839, -0.10666
+- google: ChIJ5WKTw7EEdkgRRhwij-alVfA
+- nettside: https://lyaness.com/
+- status: onskeliste
+- åpent: ma–to 17–00, fr 16–01, lø 13–01, sø 13–00
+- åpent-kilde: nettside, des. 2026
+South Bank
+
+Ryan Chetiyawardanas cocktailbar på Sea Containers London, Upper Ground 20.
+
+- en: South Bank
+
+Ryan Chetiyawardana's cocktail bar at Sea Containers London, 20 Upper Ground.
+
 ## Muséer og gallerier
 
 ### White Cube
@@ -4006,6 +4023,111 @@ Vinbar, Lower Clapton Road 107.
 - en: Lower Clapton
 
 Wine bar, 107 Lower Clapton Road.
+
+### A Bar with Shapes for a Name
+- sted: 51.53567, -0.07673
+- google: ChIJrx4282IddkgRTeHNjFC_CEA
+- nettside: https://www.clubbauhaus.com/
+- status: onskeliste
+- åpent: ma–sø 17–04
+- åpent-kilde: Google, des. 2026
+Haggerston
+
+Rémy Savages cocktailbar, minimalistisk og kunstinspirert. Kingsland Road 232.
+
+- en: Haggerston
+
+Rémy Savage's cocktail bar, minimalist and art-inspired. 232 Kingsland Road.
+
+### Chiave
+- sted: 51.52430, -0.07535
+- google: ChIJp47qUF0ddkgRLofbyxV6Ppg
+- nettside: https://chiaveshoreditch.com/
+- status: onskeliste
+- åpent: ti–on 17–00, to–lø 17–02, sø 17–23
+- åpent-kilde: Google, des. 2026
+Shoreditch
+
+Cocktailbar, Redchurch Street 36.
+
+- en: Shoreditch
+
+Cocktail bar, 36 Redchurch Street.
+
+### Equal Parts
+- sted: 51.53115, -0.06949
+- google: ChIJc96hMGIddkgRor8RI0Qujc0
+- nettside: https://www.equalpartslondon.com/
+- status: onskeliste
+- åpent: ma–to 16–00, fr 16–01, lø 12–01, sø 12–00
+- åpent-kilde: nettside, des. 2026
+Hackney Road
+
+Cocktailbar, Hackney Road 245.
+
+- en: Hackney Road
+
+Cocktail bar, 245 Hackney Road.
+
+### Satan's Whiskers
+- sted: 51.52950, -0.05617
+- google: ChIJf9GjdNscdkgRPi-9Fxb6iDo
+- nettside: https://www.satanswhiskers.com/
+- status: onskeliste
+- åpent: ma–to 17–00, fr–lø 17–01, sø 17–23.30
+- åpent-kilde: nettside, des. 2026
+Bethnal Green
+
+Nabolagsbar med klassiske og moderne klassiske cocktailer, åpnet 2013. Cambridge Heath Road 343.
+
+- en: Bethnal Green
+
+Neighbourhood bar for classic and modern classic cocktails, opened 2013. 343 Cambridge Heath Road.
+
+### Seed Library
+- sted: 51.52543, -0.07729
+- google: ChIJK0w18ZgddkgRQYTOSLWTceY
+- nettside: https://www.seedlibraryshoreditch.com/
+- status: onskeliste
+- åpent: on–to 18–01, fr–lø 17–02, sø 18–01
+- åpent-kilde: nettside, des. 2026
+Shoreditch
+
+Ryan Chetiyawardanas kjellerbar på One Hundred Shoreditch, Shoreditch High Street 100.
+
+- en: Shoreditch
+
+Ryan Chetiyawardana's basement bar at One Hundred Shoreditch, 100 Shoreditch High Street.
+
+### Tayēr + Elementary
+- sted: 51.52507, -0.09137
+- google: ChIJP72YPh8ddkgRHAMOeJp_gEI
+- nettside: https://tayer-elementary.com/
+- status: onskeliste
+- åpent: midlertidig stengt
+- åpent-kilde: nettside, des. 2026
+Old Street
+
+Monica Berg og Alex Kratenas bar: Elementary foran, Tayēr bakerst. Old Street 152. Midlertidig stengt etter brann i bygget (des. 2026).
+
+- en: Old Street
+
+Monica Berg and Alex Kratena's bar: Elementary at the front, Tayēr at the back. 152 Old Street. Temporarily closed after a fire in the building (Dec 2026).
+
+### Waltz
+- sted: 51.52323, -0.08289
+- google: ChIJnW3vxB0ddkgR78mdB6YLrq0
+- nettside: https://waltzbar.uk/
+- status: onskeliste
+- åpent: ma–to 17–00, fr–lø 17–01
+- åpent-kilde: nettside og Google, des. 2026
+Shoreditch
+
+Cocktailbar, Scrutton Street 28.
+
+- en: Shoreditch
+
+Cocktail bar, 28 Scrutton Street.
 
 ## Butikker
 

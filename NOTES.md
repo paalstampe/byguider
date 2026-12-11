@@ -6,9 +6,9 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 ## Status nå
 
-Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
+Sist oppdatert: 11. desember 2026. Historikk per dato står i ARKIV.md.
 
-- Live på https://stam.pe/byguider/ med seks byer: London (337 oppføringer, 164 på ønskelista), Oslo (133, 23), New York (96, 4),
+- Live på https://stam.pe/byguider/ med seks byer: London (345 oppføringer, 172 på ønskelista), Oslo (133, 23), New York (96, 4),
   Nice (80, 8), Tokyo (86, 7), Bangkok (40, 4). Skjulte byer (`"skjult": true`): Berlin, Mexico City, Kairo og Luxor.
 - Appen er i hovedsak ferdig: MapLibre med papirpalett og mørk modus, nabolag med presise omriss, kjerne og gater,
   flyttbar infoboks, gåturer, ønskeliste, «Nær meg», «Veibeskrivelse», «Del» med delingsside per sted, offline-lagring,
@@ -23,6 +23,9 @@ Sist oppdatert: 24. november 2026. Historikk per dato står i ARKIV.md.
   Uten: steder som bare tar walk-in, bare har Instagram/Facebook, eller der lenken ikke kunne finnes (bl.a. Faros
   med utløpt sertifikat, Sachi med nedlagt bookingside). Campobaja (Mexico City): domenet er parkert, nettsiden bør byttes.
 - 21.11.: Åpent-filteret skjuler stengte steder i stedet for å gråe dem ut (PR #134). Ingen andre steder gråes innhold ut.
+- 11.12.: Åtte barer fra Pål på ønskelista i London: Lyaness (South, ny Barer-seksjon), og i East A Bar with Shapes for a Name,
+  Chiave, Equal Parts, Satan's Whiskers, Seed Library, Tayēr + Elementary og Waltz. Tayēr + Elementary er midlertidig stengt etter brann
+  i bygget (`åpent: midlertidig stengt`); sjekk ved neste månedlige sjekk. Notatene for Chiave, Equal Parts og Waltz er bare adressen.
 - 9.12.: 17 barer på ønskelista i London (Marylebone, Mayfair, St James's, Fitzrovia, Soho, Holborn), Claudes forslag: klassiske hotellbarer
   (Fumoir, Rivoli, Vesper, Le Magritte, Scarfes, Punch Room, Parlour), Soho-klassikere (Bar Termini, Bar Américain, Swift, French House),
   eksperimentelle (Kwãnt, Three Sheets, SOMA, Kamara, Waeska) og vinbarer (Bar Crispin, The Remedy). Tider fra Google.
