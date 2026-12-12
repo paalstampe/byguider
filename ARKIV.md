@@ -203,6 +203,21 @@ Fra Status nå (flyttet 15.11.):
   likt i reiseplanleggingen (`tilbakeLukker`). Android og Windows er simulert med Playwright/Chromium mot stam.pe: layout,
   infoboks, tilbakeknapp og JS-feil OK, også med faste rullefelt (panelet blir 18 px smalere, ingenting kuttes). Ikke sett på ekte enheter.
 
+### Status til 5.12.2026 (flyttet fra NOTES 12.12.)
+
+- 15.11.: Restauranter har fått `booking:` (bookingsiden; lenken «Bestill bord» mellom «Nettside» og «Del» i infoboksen), 260 av 331.
+  Uten: steder som bare tar walk-in, bare har Instagram/Facebook, eller der lenken ikke kunne finnes (bl.a. Faros
+  med utløpt sertifikat, Sachi med nedlagt bookingside). Campobaja (Mexico City): domenet er parkert, nettsiden bør byttes.
+- 21.11.: Åpent-filteret skjuler stengte steder i stedet for å gråe dem ut (PR #134). Ingen andre steder gråes innhold ut.
+- 5.12.: The Polo Bar og 4 Charles Prime Rib lagt på ønskelista i New York (Polo Bar tar bare telefonbestilling, ingen booking:).
+- 3.12.: Fem barer i hovedlista i London: 42, Artesian, Coburg Bar, The Connaught Bar og The Donovan Bar.
+- 3.12.: Alle barer (57, ni byer) har fått `åpent:`, fra nettsiden der den har tider, ellers Google. `tidssone:` lagt inn for Bangkok, Berlin, Kairo, Mexico City, New York og Tokyo.
+- 1.12.: Hely og Maison Joia lagt på ønskelista i Nice.
+- 24.11.: Lasarett Matbar (Oslo) flyttet fra ønskelista til restaurantene, uten ★.
+- 24.11.: blankt kart i Safari på Vibekes Mac (kom tilbake etter «Slett»). Årsak: `sw.js` lagret opake no-cors-svar fra CARTO for godt.
+  Rettet i PR #136: bare lesbare svar lagres, opake kopier hentes på nytt, og sprite-adressen med `?key=` er rettet. Selve feilen
+  lot seg ikke gjenskape i Playwright-WebKit. CARTO bruker nå versjonerte flisadresser (`/v/<dato>/`, «Voyager (Protomaps)» fra 18.11.).
+
 ## Publisering (fra Neste steg, 5.11.)
 
 - Publiseringen er felles for alle tre: `pages.yml` kaller `paalstampe/paalstampe.github.io/.github/workflows/publiser.yml@main`
@@ -346,3 +361,6 @@ Fra Status nå (flyttet 15.11.):
 - 2026-11-12: CLAUDE.md holdes under 150 linjer: oppskrifter som bare trengs i bestemte oppgaver, står i skillen eller HANDOVER (Google Maps-oppskrifter i ny-by, nabolagskilder i HANDOVER), mens regelen står igjen i CLAUDE.md.
 - 2026-11-16: På mobil (stående) starter kartet under statuslinja (`.app` padding-top = safe-area-inset-top, `html` scroll-padding-top). Med viewport-fit=cover lå kartet under klokka, og iOS 26 Safari demper det området, inkludert +-knappen. Gjort likt i byguidene og reiseplanleggingen.
 - 2026-11-16: Londons startutsnitt på desktop går fra Clarendon Cross til gåturen fra London Fields (`utsnitt:` i frontmatter, PR #131). Utsnittet med alle stedene ble for vidt; nord og sør (Highbury, Brixton) får heller havne litt utenfor kanten.
+- 2026-11-21: Åpent-filteret (Søndag/Mandag) skjuler steder som er stengt den dagen, i stedet for å tone dem ned (Pål ville ikke se dem). Steder uten åpningstider vises fortsatt.
+- 2026-11-24: ★ fjernes når et sted flyttes fra ønskelista til hovedlista, med mindre Pål sier noe annet (★ betyr førstevalg på ønskelista, favoritt i hovedlista). Står i CLAUDE.md og i formatkommentaren i alle byfilene.
+- 2026-11-24: `sw.js` lagrer aldri opake (no-cors) svar for kartet, og kartstilen fornyes ikke på alder: de lagrede offline-flisene hører til flisversjonen i den lagrede stilen, og CARTO svarer fortsatt på eldre versjoner.
