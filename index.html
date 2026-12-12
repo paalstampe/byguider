@@ -31,7 +31,7 @@
 <main class="forside-innhold">
   <header class="sidebar-head forside-head">
     <nav class="smuler" data-t-aria="duErHer">
-      <a href="/" data-t="hjem">Hjem</a><span class="smule-skille">/</span><span aria-current="page" data-t="byguider">Byguider</span>
+      <a href="/" data-t="hjem" data-lang-lenke>Hjem</a><span class="smule-skille">/</span><span aria-current="page" data-t="byguider">Byguider</span>
       <span class="sprakvalg" role="group" data-t-aria="sprak"><button type="button" data-sprak="no" lang="no">NO</button><span class="smule-skille">/</span><button type="button" data-sprak="en" lang="en">EN</button></span>
     </nav>
     <h1 class="tittel" data-t="tittel">Pål og Vibekes byer</h1>
@@ -110,6 +110,8 @@ function tegn() {
   document.querySelectorAll('.sprakvalg [data-sprak]').forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.sprak === sprak ? 'true' : 'false');
   });
+  // Hjem-lenken får ?lang=en på engelsk, som i byene og reiseplanleggingen
+  document.querySelectorAll('[data-lang-lenke]').forEach(a => { a.href = en ? '/?lang=en' : '/'; });
 
   if (!lagrer && !merknadSatt) document.getElementById('offline-merknad').textContent = T.lagreMerknad;
   visLagring();

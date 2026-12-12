@@ -230,6 +230,16 @@ function oversettDom() {
   document.querySelectorAll('[data-t-placeholder]').forEach(e => { e.placeholder = t(e.dataset.tPlaceholder); });
   document.querySelectorAll('.sprakvalg [data-sprak]').forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.sprak === SPRAK ? 'true' : 'false');
+  });  settLangLenker(SPRAK === 'en');
+}
+
+/* Lenker merket data-lang-lenke (brødsmulene) får ?lang=en på engelsk, så en delt engelsk lenke holder seg engelsk videre
+   (som på stam.pe og i reiseplanleggingen). */
+function settLangLenker(en) {
+  document.querySelectorAll('[data-lang-lenke]').forEach(a => {
+    const u = new URL(a.getAttribute('href'), location.href);
+    if (en) u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+    a.href = u.pathname + u.search;
   });
 }
 
@@ -687,7 +697,7 @@ const SKALL = `
   <aside class="sidebar">
     <header class="sidebar-head">
       <nav class="smuler" data-t-aria="duErHer">
-        <a href="/" data-t="hjem"></a><span class="smule-skille">/</span><a href="${new URL('./', BASE).href}" data-t="byguider"></a><span class="smule-skille">/</span><span id="smule-by" aria-current="page"></span>${SPRAKVALG}
+        <a href="/" data-t="hjem" data-lang-lenke></a><span class="smule-skille">/</span><a href="${new URL('./', BASE).href}" data-t="byguider" data-lang-lenke></a><span class="smule-skille">/</span><span id="smule-by" aria-current="page"></span>${SPRAKVALG}
       </nav>
       <h1 class="tittel" id="tittel"></h1>
       <p class="kicker" id="kicker" hidden></p>
