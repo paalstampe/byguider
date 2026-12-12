@@ -71,6 +71,7 @@ const TEKST = {
   no: {
     sprak: 'Språk',
     duErHer: 'Du er her',
+    hjem: 'Hjem',
     byguider: 'Byguider',
     tilLista: 'Liste ↓',
     tilKartet: 'Kart ↑',
@@ -132,6 +133,7 @@ const TEKST = {
   en: {
     sprak: 'Language',
     duErHer: 'You are here',
+    hjem: 'Home',
     byguider: 'City guides',
     tilLista: 'List ↓',
     tilKartet: 'Map ↑',
@@ -685,7 +687,7 @@ const SKALL = `
   <aside class="sidebar">
     <header class="sidebar-head">
       <nav class="smuler" data-t-aria="duErHer">
-        <a href="/">stam.pe</a><span class="smule-skille">/</span><a href="${new URL('./', BASE).href}" data-t="byguider"></a><span class="smule-skille">/</span><span id="smule-by" aria-current="page"></span>${SPRAKVALG}
+        <a href="/" data-t="hjem"></a><span class="smule-skille">/</span><a href="${new URL('./', BASE).href}" data-t="byguider"></a><span class="smule-skille">/</span><span id="smule-by" aria-current="page"></span>${SPRAKVALG}
       </nav>
       <h1 class="tittel" id="tittel"></h1>
       <p class="kicker" id="kicker" hidden></p>

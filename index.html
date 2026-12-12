@@ -31,7 +31,7 @@
 <main class="forside-innhold">
   <header class="sidebar-head forside-head">
     <nav class="smuler" data-t-aria="duErHer">
-      <a href="/">stam.pe</a><span class="smule-skille">/</span><span aria-current="page" data-t="byguider">Byguider</span>
+      <a href="/" data-t="hjem">Hjem</a><span class="smule-skille">/</span><span aria-current="page" data-t="byguider">Byguider</span>
       <span class="sprakvalg" role="group" data-t-aria="sprak"><button type="button" data-sprak="no" lang="no">NO</button><span class="smule-skille">/</span><button type="button" data-sprak="en" lang="en">EN</button></span>
     </nav>
     <h1 class="tittel" data-t="tittel">Pål og Vibekes byer</h1>
@@ -59,7 +59,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
    By med «skjult»: true vises ikke her og tas ikke med i «Lagre alle byene», men guiden virker på /<id>/. */
 const NOKKEL = 'byguider-sprak';
 const TEKST = {
-  no: { duErHer: 'Du er her', sidetittel: 'Pål og Vibekes byguider', byguider: 'Byguider', tittel: 'Pål og Vibekes byer', kicker: 'Høyst subjektive byguider',
+  no: { duErHer: 'Du er her', hjem: 'Hjem', sidetittel: 'Pål og Vibekes byguider', byguider: 'Byguider', tittel: 'Pål og Vibekes byer', kicker: 'Høyst subjektive byguider',
         ingress: 'Høyst subjektive guider til nabolag, restauranter og annet verdt en omvei. Byene slik vi bruker dem.', byer: 'Byer', sprak: 'Språk',
         lagreAlle: 'Lagre alle byene for bruk offline',
         lagreMerknad: 'Henter kartene for alle byene, ca. 200 MB i alt. Bruk wifi.',
@@ -71,7 +71,7 @@ const TEKST = {
         slett: 'Slett',
         slettSporsmal: 'Slette byguidene fra denne enheten? Kartene lastes ned igjen neste gang du åpner en by med nett.',
         klar: dato => 'Tilgjengelig offline · ' + dato },
-  en: { duErHer: 'You are here', sidetittel: 'Pål and Vibeke’s city guides', byguider: 'City guides', tittel: 'Pål and Vibeke’s cities', kicker: 'Opinionated city guides',
+  en: { duErHer: 'You are here', hjem: 'Home', sidetittel: 'Pål and Vibeke’s city guides', byguider: 'City guides', tittel: 'Pål and Vibeke’s cities', kicker: 'Opinionated city guides',
         ingress: 'Opinionated guides to neighbourhoods, restaurants and more worth a detour. The cities as we use them.', byer: 'Cities', sprak: 'Language',
         lagreAlle: 'Save all cities for offline use',
         lagreMerknad: 'Downloads the maps for all cities, about 200 MB in total. Use Wi-Fi.',
