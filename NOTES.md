@@ -6,9 +6,10 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 ## Status nå
 
-Sist oppdatert: 11. desember 2026. Historikk per dato står i ARKIV.md.
+Sist oppdatert: 12. desember 2026. Historikk per dato står i ARKIV.md.
 
 - 12.12.: Brødsmulene sier «Hjem» / «Home» i stedet for «stam.pe», og lenkene er kobberfarget med understrek og større trykkflate (byguider PR #138, reiseplanlegging PR #67). Folk fant ikke tilbake til forsiden.
+  Hjem og Byguider får `?lang=en` på engelsk (`data-lang-lenke`, PR #139), som i reiseplanleggingen.
 - Live på https://stam.pe/byguider/ med seks byer: London (345 oppføringer, 172 på ønskelista), Oslo (133, 23), New York (96, 4),
   Nice (80, 8), Tokyo (86, 7), Bangkok (40, 4). Skjulte byer (`"skjult": true`): Berlin, Mexico City, Kairo og Luxor.
 - Appen er i hovedsak ferdig: MapLibre med papirpalett og mørk modus, nabolag med presise omriss, kjerne og gater,
@@ -103,6 +104,8 @@ Sist oppdatert: 11. desember 2026. Historikk per dato står i ARKIV.md.
 ## Beslutningslogg
 
 Hele loggen står i ARKIV.md. Nye beslutninger skrives her og flyttes dit ved neste opprydding.
+
+- 2026-12-12: Brødsmulene starter med «Hjem», ikke «stam.pe», og lenkene er kobber med understrek. Folk fant ikke tilbake: merkenavnet ble ikke lest som forsiden, og dempet grå tekst lignet en etikett. Ingen egen tilbakepil (overlapper brødsmulene).
 
 - 2026-11-21: Åpent-filteret (Søndag/Mandag) skjuler steder som er stengt den dagen, i stedet for å tone dem ned (Pål ville ikke se dem). Steder uten åpningstider vises fortsatt.
 - 2026-11-24: ★ fjernes når et sted flyttes fra ønskelista til hovedlista, med mindre Pål sier noe annet (★ betyr førstevalg på ønskelista, favoritt i hovedlista). Står i CLAUDE.md og i formatkommentaren i alle byfilene.
