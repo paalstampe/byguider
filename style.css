@@ -57,7 +57,7 @@ html, body {
   padding: 34px 32px 20px;
 }
 
-/* Brødsmuler: stam.pe / Byguider / London */
+/* Brødsmuler: Hjem / Byguider / London */
 .smuler {
   margin: 0 0 12px;
   font-size: 11px;
@@ -70,12 +70,19 @@ html, body {
   align-items: baseline;
 }
 
+/* Lenkene skal se klikkbare ut (understrek i kobber), og trykkflaten er større enn teksten */
 .smuler a {
-  color: var(--dempet);
-  text-decoration: none;
+  color: var(--aksent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--aksent) 45%, transparent);
+  padding: 12px 6px;
+  margin: -12px -6px;
 }
 
-@media (hover: hover) and (pointer: fine) { .smuler a:hover { color: var(--aksent); } }
+@media (hover: hover) and (pointer: fine) { .smuler a:hover { color: var(--aksent-hover); text-decoration-color: currentColor; } }
+.smuler a:focus-visible { outline: 1px solid var(--aksent); outline-offset: -5px; }
 .smuler [aria-current] { color: var(--tekst); }
 .smule-skille { margin: 0 8px; color: var(--kant); font-weight: 400; }
 
