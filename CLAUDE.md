@@ -53,6 +53,7 @@ Store filer (app.js ~100 KB, data/london.md ~90 KB, data/*-geometri.geojson): fi
   simulerer Android-telefoner og -nettbrett, Windows (faste rullefelt, musehjul) og PC med berøringsskjerm (Chromium). Kjør ved endringer
   i layout, kartbevegelse eller infoboks. Ekte enheter og Firefox dekkes ikke.
 - Før fletting av kodeendringer: kjør /code-review (standardnivå) og /simplify på grenen selv, uten at Pål ber om det.
+  Er endringen liten (under rundt 100 linjer), gjør du begge gjennomgangene selv i økta, uten underagenter.
   Rett funnene som holder, nevn kort i PR-beskrivelsen hva som ble funnet og rettet. Gjelder ikke rene data- og tekstendringer.
 - Fletting: Kan du selv verifisere at alt er i orden (skjermbilder mobil + desktop, ingen JS-feil),
   åpne PR og flett uten å spørre. Er det noe Pål bør se på (designvalg, smak, usikkerhet), vis ham det
