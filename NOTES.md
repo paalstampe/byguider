@@ -6,8 +6,11 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 ## Status nå
 
-Sist oppdatert: 12. desember 2026. Historikk per dato står i ARKIV.md.
+Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
 
+- 13.12.: Infoboksen på mobil går klar av «Liste ↓» og kildehenvisningen (© OpenStreetMap) nederst i kartet (PR #140).
+  Kildehenvisningen var ikke regnet som hindring, og «Liste ↓» ble hoppet over når et sted ble valgt i lista mens siden rullet opp.
+  Testet i 390/430 px, mørk modus, desktop og plattformtest; ikke sett på Påls iPhone ennå.
 - 12.12.: Brødsmulene sier «Hjem» / «Home» i stedet for «stam.pe», og lenkene er kobberfarget med understrek og større trykkflate (byguider PR #138, reiseplanlegging PR #67). Folk fant ikke tilbake til forsiden.
   Hjem og Byguider får `?lang=en` på engelsk (`data-lang-lenke`, PR #139), som i reiseplanleggingen.
 - Live på https://stam.pe/byguider/ med seks byer: London (345 oppføringer, 172 på ønskelista), Oslo (133, 23), New York (96, 4),
