@@ -1353,9 +1353,10 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
 
   /* Lang tekst kan få infoboksen til å stikke ut av kartet (særlig på mobil, der kartet er lavt).
      Flytt kartet akkurat så mye at hele boksen synes; er den høyere enn kartet, vises toppen.
-     Knappene øverst til venstre (zoom, hele byen, posisjon) og «Liste ↓» nederst til venstre (stående mobil)
-     skal heller ikke dekke boksen: da flyttes den til høyre for dem, eller forbi dem i høyden
-     (ned under knappene øverst, opp over knappen nederst) hvis den ikke får plass i bredden. */
+     Knappene øverst til venstre (zoom, hele byen, posisjon), «Liste ↓» nederst til venstre (stående mobil)
+     og kildehenvisningen nederst til høyre skal heller ikke dekke boksen: da flyttes den til høyre for dem,
+     eller forbi dem i høyden (ned under knappene øverst, opp over dem nederst) hvis den ikke får plass i bredden.
+     Kildehenvisningen sjekkes sist, så boksen også går klar av den etter å ha flyttet seg forbi «Liste ↓». */
   function faaPopupInn() {
     if (!popup.isOpen()) return;
     const boks = popup.getElement().getBoundingClientRect();
@@ -1367,24 +1368,35 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
       : 0;
     let dx = forskyv(boks.left, boks.right, ramme.left, ramme.right);
     let dy = forskyv(boks.top, boks.bottom, ramme.top, ramme.bottom);
-    const listeKnapp = document.getElementById('til-lista');
+    const rute = el => el && el.getBoundingClientRect();
     const hindringer = [
-      { el: kart.getContainer().querySelector('.maplibregl-ctrl-top-left'), nede: false },
-      // Når kartet er rullet bort, står knappen fast utenfor kartet og er ikke i veien.
-      { el: listeKnapp && !listeKnapp.classList.contains('til-lista--kart') ? listeKnapp : null, nede: true }
+      { k: rute(kart.getContainer().querySelector('.maplibregl-ctrl-top-left')), nede: false },
+      { k: listeKnappIKartet(ramme), nede: true },
+      { k: rute(kart.getContainer().querySelector('.maplibregl-ctrl-bottom-right')), nede: true }
     ];
-    hindringer.forEach(({ el, nede }) => {
-      const k = el && el.getBoundingClientRect();
+    hindringer.forEach(({ k, nede }) => {
       if (!k || !k.width || !k.height) return;
       const venstre = boks.left - dx, topp = boks.top - dy;
       const hoyre = venstre + boks.width, bunn = topp + boks.height;
       if (venstre < k.right && topp < k.bottom && hoyre > k.left && bunn > k.top) {
         if (boks.width <= ramme.right - k.right - 2 * marg) dx += venstre - (k.right + marg);
-        else if (nede) dy += bunn - (k.top - marg);
+        // Oppover ikke lenger enn at toppen av boksen fortsatt synes
+        else if (nede) dy += Math.min(bunn - (k.top - marg), topp - (ramme.top + marg));
         else dy += topp - k.bottom;
       }
     });
     if (Math.abs(dx) > 1 || Math.abs(dy) > 1) kart.panBy([dx, dy], { duration: 400 });
+  }
+
+  /* «Liste ↓» sin plass nederst til venstre i kartet. Åpnes et sted fra lista, ruller siden opp til kartet
+     samtidig, og knappen kan fortsatt stå fast utenfor kartet (til-lista--kart) når boksen plasseres;
+     da regnes plassen ut fra kartets kant (left/bottom 10px i style.css), ikke der knappen står nå. */
+  function listeKnappIKartet(ramme) {
+    const knapp = document.getElementById('til-lista');
+    if (!knapp || !knapp.offsetWidth) return null;
+    if (!knapp.classList.contains('til-lista--kart')) return knapp.getBoundingClientRect();
+    const v = ramme.left + 10, b = ramme.bottom - 10;
+    return { left: v, right: v + knapp.offsetWidth, top: b - knapp.offsetHeight, bottom: b, width: knapp.offsetWidth, height: knapp.offsetHeight };
   }
 
   /* Infoboksen kan dras bort når den dekker gatene. Forskyvningen legges som transform på
