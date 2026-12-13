@@ -536,6 +536,10 @@ Hvert trinn skal kunne committes for seg og fungere alene.
 - Infoboks unna kartknappene (grenen `nifty-noether-ep5o2q`, 4.10.): `faaPopupInn` regner også
   knappene øverst til venstre som hindring — boksen flyttes til høyre for dem, eller ned under dem
   hvis den ikke får plass i bredden.
+- Infoboks unna «Liste ↓» og kildehenvisningen (grenen `infoboks-unnga-kildehenvisning`, 13.12.): også «Liste ↓»
+  og kildehenvisningen nederst til høyre er hindringer (sjekkes i den rekkefølgen, så boksen som flyttes forbi
+  «Liste ↓» også går klar av kildehenvisningen). «Liste ↓» regnes på sin plass i kartet selv mens den står fast
+  utenfor (`listeKnappIKartet`), fordi siden ruller opp til kartet samtidig når et sted velges i lista.
 - Sidepanelet ruller samlet på desktop (grenen `epic-mendel-vk2p30`, 5.10.): hele sidebaren har
   ett rullefelt (overskrift, søk og filtre ruller bort), tellerlinjen blir liggende øverst — som i
   Reiseplanlegging. Mobil uendret.
