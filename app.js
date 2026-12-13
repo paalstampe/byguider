@@ -906,6 +906,7 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
   const mobilvisning = () => smalSkjerm.matches && sideMeta && sideMeta.senterMobil && typeof sideMeta.zoomMobil === 'number'
     ? { center: sideMeta.senterMobil, zoom: sideMeta.zoomMobil } : null;
   const tilStart = () => {
+    slippPosisjon();
     const mobil = startutsnitt && mobilvisning();
     if (mobil) kart.flyTo(Object.assign({ duration: 800 }, mobil));
     else if (startutsnitt) kart.fitBounds(startutsnitt, { padding: 50, duration: 800 });
@@ -940,6 +941,12 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
     }), 'top-left');
     posisjonKtrl.on('geolocate', e => posisjonFunnet(e.coords.longitude, e.coords.latitude));
     posisjonKtrl.on('error', e => { if (e.code === 1) glemPosisjon(); });
+  }
+  /* Våre egne kartbevegelser skal stoppe følgingen (prikken blir stående), ellers drar neste posisjon
+     kartet tilbake. MapLibre gjør det selv bare når kartet flyttes uten zoom, så vi kaller dens egen
+     håndtering før bevegelsen starter. Privat API: forsvinner den, skjer bare ingenting. */
+  function slippPosisjon() {
+    if (posisjonKtrl && posisjonKtrl._watchState === 'ACTIVE_LOCK' && posisjonKtrl._onMoveStart) posisjonKtrl._onMoveStart({});
   }
 
   const kartKlar = new Promise(res => kart.once('load', res));
@@ -1459,6 +1466,7 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
   /* «Zoom inn» i popupen: til området når det er tegnet, ellers et godt stykke inn —
      nabolag til bydelsnivå, enkeltsteder til gatenivå. */
   function zoomInn(o) {
+    slippPosisjon();
     if (o.fokusBbox) kart.fitBounds(o.fokusBbox, { padding: 90, maxZoom: 16, duration: 700 });
     else if (o.erLinje && o.bbox) kart.fitBounds(o.bbox, { padding: 70, maxZoom: 15, duration: 700 });
     else if (o.punkt) {
@@ -1938,6 +1946,7 @@ function start(DATA_NAVN, DATA_URL, GEO_URL) {
     settOnskeliste(erOnskeliste(o.p));   // et sted fra adressen kan ligge i den andre visningen
     state.valgtId = id;
     visFokus(o);
+    if (flyTil) slippPosisjon();
 
     if (o.erLinje) {
       if (flyTil && o.bbox) kart.fitBounds(o.bbox, { padding: 70, maxZoom: 15, duration: 600 });
