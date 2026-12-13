@@ -10,7 +10,7 @@ zoom: 11
 senter-mobil: 51.5200, -0.1350
 zoom-mobil: 10.7
 utsnitt: Clarendon Cross | London Fields → Spitalfields
-oppdatert: 2026-11-16
+oppdatert: 2026-12-13
 tidssone: Europe/London
 ---
 
@@ -1568,6 +1568,54 @@ Heston Blumenthals britiske restaurant med historiske retter, på Mandarin Orien
 
 Heston Blumenthal’s British restaurant serving historic dishes, at the Mandarin Oriental Hyde Park. 66 Knightsbridge.
 
+### MAZA Mayfair
+- sted: 51.51103, -0.14479
+- google: ChIJqy-cHwAFdkgRoABu3g3UlM8
+- nettside: https://mazamayfair.com/
+- booking: https://www.sevenrooms.com/explore/maza/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 12–16 + 18–00, sø 12–22
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Gresk, Bruton Place 21–23.
+
+- en: Mayfair
+
+Greek, 21–23 Bruton Place.
+
+### 74 Duke
+- sted: 51.51343, -0.15115
+- google: ChIJF3tZziYFdkgRGqx2zlW339I
+- nettside: https://www.74duke.com/
+- booking: https://www.sevenrooms.com/explore/74duke/reservations/create/search/
+- status: onskeliste
+- åpent: ma–to 12–23, fr–lø 12–23.30, sø 12–22
+- åpent-kilde: Google, des. 2026
+Mayfair
+
+Duke Street 74.
+
+- en: Mayfair
+
+74 Duke Street.
+
+### Wiltons
+- sted: 51.50771, -0.13924
+- google: ChIJbemuSNYEdkgRGcSDvjPdl9s
+- nettside: https://www.wiltons.co.uk/
+- booking: https://www.sevenrooms.com/reservations/wiltons
+- status: onskeliste
+- åpent: ma–fr 12–21.45, lø 17.30–21.45
+- åpent-kilde: Google, des. 2026
+St James's
+
+Klassisk britisk fisk og skalldyr, Jermyn Street 55.
+
+- en: St James's
+
+Classic British fish and seafood, 55 Jermyn Street.
+
 ## Kaféer
 
 ### Gail's
@@ -2411,6 +2459,22 @@ Fin pub i The Langham, Langham Place 15, med mat fra Michel Roux Jr.
 - en: Marylebone
 
 Smart pub at The Langham, 15 Langham Place, with food by Michel Roux Jr.
+
+### Tiny Wine
+- sted: 51.51950, -0.14008
+- google: ChIJg2V0GdEbdkgRq8GHlaI4tQQ
+- nettside: https://www.eatcrudo.com/tiny-wine
+- booking: https://www.sevenrooms.com/explore/tinywine/reservations/create/search
+- status: onskeliste
+- åpent: ti 16–22.30, on 16–23, to 16–23.30, fr–lø 13–23.30
+- åpent-kilde: Google, des. 2026
+Fitzrovia
+
+Vinbar og vinbutikk med naturvin fra små produsenter og latinamerikanske småretter, Foley Street 21.
+
+- en: Fitzrovia
+
+Wine bar and shop with low-intervention wines from small producers and Latin American small plates, 21 Foley Street.
 
 ## Jazzklubber
 

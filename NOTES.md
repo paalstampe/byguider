@@ -8,12 +8,14 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
 
+- 13.12.: Fra Pål på ønskelista: London Central MAZA Mayfair, 74 Duke, Wiltons (restauranter, med SevenRooms) og Tiny Wine (bar, Fitzrovia);
+  Oslo Bar Lardo (Møllergata 38A, satt til Sentrum; Google sier Grünerløkka). Notatene er korte utkast, tider fra Google.
 - 13.12.: Infoboksen på mobil går klar av «Liste ↓» og kildehenvisningen (© OpenStreetMap) nederst i kartet (PR #140).
   Kildehenvisningen var ikke regnet som hindring, og «Liste ↓» ble hoppet over når et sted ble valgt i lista mens siden rullet opp.
   Testet i 390/430 px, mørk modus, desktop og plattformtest; ikke sett på Påls iPhone ennå.
 - 12.12.: Brødsmulene sier «Hjem» / «Home» i stedet for «stam.pe», og lenkene er kobberfarget med understrek og større trykkflate (byguider PR #138, reiseplanlegging PR #67). Folk fant ikke tilbake til forsiden.
   Hjem og Byguider får `?lang=en` på engelsk (`data-lang-lenke`, PR #139), som i reiseplanleggingen.
-- Live på https://stam.pe/byguider/ med seks byer: London (345 oppføringer, 172 på ønskelista), Oslo (133, 23), New York (96, 4),
+- Live på https://stam.pe/byguider/ med seks byer: London (349 oppføringer, 176 på ønskelista), Oslo (134, 24), New York (96, 4),
   Nice (80, 8), Tokyo (86, 7), Bangkok (40, 4). Skjulte byer (`"skjult": true`): Berlin, Mexico City, Kairo og Luxor.
 - Appen er i hovedsak ferdig: MapLibre med papirpalett og mørk modus, nabolag med presise omriss, kjerne og gater,
   flyttbar infoboks, gåturer, ønskeliste, «Nær meg», «Veibeskrivelse», «Del» med delingsside per sted, offline-lagring,

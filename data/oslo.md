@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 59.9180, 10.7400
 zoom: 13
-oppdatert: 2026-12-04
+oppdatert: 2026-12-13
 tidssone: Europe/Oslo
 ---
 
@@ -1557,6 +1557,18 @@ Sentrum
 Klassisk bar fra 1950-tallet. Brugata 3A.
 - en: Sentrum
 Classic bar from the 1950s. Brugata 3A.
+
+### Bar Lardo
+- sted: 59.91768, 10.75035
+- google: ChIJ_dtoiWNuQUYRW0WqErkguCw
+- nettside: https://www.barlardo.no/
+- status: onskeliste
+- åpent: ti–to 16–00, fr–lø 16–03
+- åpent-kilde: nettside og Google, des. 2026
+Sentrum
+Møllergata 38A.
+- en: Sentrum
+Møllergata 38A.
 
 ## Jazzklubber
 
