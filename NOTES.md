@@ -28,14 +28,6 @@ Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
 - Skyjobber: månedlig sjekk (1. hver måned kl. 06; stengte steder, nettsider og bookinglenker, https://claude.ai/code/routines/trig_01DvX7PTCcLcRy2QmYL2Jrcj)
   og halvårlig tidssjekk (15.3. og 15.9.; `.claude/googlesjekk.py --tider`, https://claude.ai/code/routines/trig_012amhPG41tyfMW5ic5vLbG6).
 - Publiseringen er felles for alle tre repoene (publiser.yml i paalstampe.github.io), hopper over uendret innhold og publiserer ikke dokumentasjon.
-- 11.12.: Åtte barer fra Pål på ønskelista i London: Lyaness (South, ny Barer-seksjon), og i East A Bar with Shapes for a Name,
-  Chiave, Equal Parts, Satan's Whiskers, Seed Library, Tayēr + Elementary og Waltz. Tayēr + Elementary er midlertidig stengt etter brann
-  i bygget (`åpent: midlertidig stengt`); sjekk ved neste månedlige sjekk. Notatene for Chiave, Equal Parts og Waltz er bare adressen.
-- 9.12.: 17 barer på ønskelista i London (Marylebone, Mayfair, St James's, Fitzrovia, Soho, Holborn), Claudes forslag: klassiske hotellbarer
-  (Fumoir, Rivoli, Vesper, Le Magritte, Scarfes, Punch Room, Parlour), Soho-klassikere (Bar Termini, Bar Américain, Swift, French House),
-  eksperimentelle (Kwãnt, Three Sheets, SOMA, Kamara, Waeska) og vinbarer (Bar Crispin, The Remedy). Tider fra Google.
-  Samme dag: sju til i Marylebone (Dive, Golden Eagle, Mour, Smokey Kudu, Temper Tantrums, The Wigmore, 28°–50°),
-  og The Rivoli Bar flyttet til hovedlista. Blind Pig er nedlagt (Kamara har lokalet i Poland Street).
 - Ingen åpne grener utenom `main`.
 
 ## Neste steg

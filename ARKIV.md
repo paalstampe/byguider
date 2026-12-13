@@ -218,6 +218,17 @@ Fra Status nå (flyttet 15.11.):
   Rettet i PR #136: bare lesbare svar lagres, opake kopier hentes på nytt, og sprite-adressen med `?key=` er rettet. Selve feilen
   lot seg ikke gjenskape i Playwright-WebKit. CARTO bruker nå versjonerte flisadresser (`/v/<dato>/`, «Voyager (Protomaps)» fra 18.11.).
 
+### Status 9.–11.12.2026 (flyttet fra NOTES 13.12.)
+
+- 11.12.: Åtte barer fra Pål på ønskelista i London: Lyaness (South, ny Barer-seksjon), og i East A Bar with Shapes for a Name,
+  Chiave, Equal Parts, Satan's Whiskers, Seed Library, Tayēr + Elementary og Waltz. Tayēr + Elementary er midlertidig stengt etter brann
+  i bygget (`åpent: midlertidig stengt`); sjekk ved neste månedlige sjekk. Notatene for Chiave, Equal Parts og Waltz er bare adressen.
+- 9.12.: 17 barer på ønskelista i London (Marylebone, Mayfair, St James's, Fitzrovia, Soho, Holborn), Claudes forslag: klassiske hotellbarer
+  (Fumoir, Rivoli, Vesper, Le Magritte, Scarfes, Punch Room, Parlour), Soho-klassikere (Bar Termini, Bar Américain, Swift, French House),
+  eksperimentelle (Kwãnt, Three Sheets, SOMA, Kamara, Waeska) og vinbarer (Bar Crispin, The Remedy). Tider fra Google.
+  Samme dag: sju til i Marylebone (Dive, Golden Eagle, Mour, Smokey Kudu, Temper Tantrums, The Wigmore, 28°–50°),
+  og The Rivoli Bar flyttet til hovedlista. Blind Pig er nedlagt (Kamara har lokalet i Poland Street).
+
 ## Publisering (fra Neste steg, 5.11.)
 
 - Publiseringen er felles for alle tre: `pages.yml` kaller `paalstampe/paalstampe.github.io/.github/workflows/publiser.yml@main`
