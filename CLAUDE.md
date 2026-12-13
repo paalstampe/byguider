@@ -41,6 +41,9 @@ Store filer (app.js ~100 KB, data/london.md ~90 KB, data/*-geometri.geojson): fi
 - Posisjon («Nær meg», posisjonsknappen) testes i nettleserpanelet med falsk posisjon: last siden på nytt, og kjør så
   `Object.defineProperty(navigator, 'geolocation', { value: { watchPosition: ok => (setTimeout(() => ok({ coords: { latitude, longitude } }), 50), 1), getCurrentPosition: ok => ok({ coords: { latitude, longitude } }), clearWatch() {} } })`
   før du trykker. Går bare én gang per lasting; ikke vent på ekte getCurrentPosition (panelet svarer ikke). Fjern `byguider-posisjon` fra localStorage etterpå.
+  Posisjonsknappen er da alt deaktivert (MapLibre sjekket støtten før den falske posisjonen kom): kjør
+  `b = document.querySelector('.maplibregl-ctrl-geolocate'); b.disabled = false; b.click()`. Skal posisjonen oppdateres
+  (følgemodus), la watchPosition kalle `ok` med setInterval og ta med `accuracy` i coords.
 - iOS-simulatoren (Xcode er installert på Macen) brukes bare når det trengs, dvs. for ting bare ekte iOS Safari viser:
   notch/Dynamic Island, safe area, Safaris verktøylinje, selve rotasjonen, tekstforstørrelse og «Legg til på Hjem-skjerm».
   Åpne URL i Safari via simulatorverktøyet. Ikke i skyøkter.
