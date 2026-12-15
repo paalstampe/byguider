@@ -460,22 +460,6 @@ Srilankisk, Wigmore Street 77.
 
 Sri Lankan, 77 Wigmore Street.
 
-### Rosa's Thai
-- sted: 51.52063, -0.15662
-- google: ChIJCfnKpkcbdkgRyMV_n8aHLQA
-- nettside: https://rosasthai.com/locations/baker-street-restaurant
-- booking: https://www.sevenrooms.com/explore/rosasthaibakerstreet/reservations/create/search/
-- status: onskeliste
-- åpent: ma–to 12–22.30, fr–lø 12–23, sø 12–22
-- åpent-kilde: nettside, nov. 2026
-Marylebone
-
-Thai, Baker Street 100.
-
-- en: Marylebone
-
-Thai, 100 Baker Street.
-
 ### St. JOHN Marylebone
 - sted: 51.51759, -0.15058
 - google: ChIJHUUaWNIadkgRWnUcXiCAYYk
@@ -507,22 +491,6 @@ Asiatisk fusion, Blandford Street 19–21.
 - en: Marylebone
 
 Asian fusion, 19–21 Blandford Street.
-
-### Bone Daddies
-- sted: 51.51562, -0.15070
-- google: ChIJ_RaaxdIadkgRrV9WYjuuLxI
-- nettside: https://www.bonedaddies.com/restaurant/bond-st/
-- booking: https://web.dojo.app/create_booking/vendor/hoveDAmpApJHFnvkhpt-FFa4GiWiHVvuJIOp38nsnpw_restaurant
-- status: onskeliste
-- åpent: ma–on 10–22, to–lø 10–23, sø 10–22
-- åpent-kilde: Google, nov. 2026
-Marylebone
-
-Ramen, James Street 46–48.
-
-- en: Marylebone
-
-Ramen, 46–48 James Street.
 
 ### The Italian Greyhound
 - sted: 51.51442, -0.16116
@@ -842,22 +810,6 @@ Indokinesisk, Berwick Street 77.
 
 Indo-Chinese, 77 Berwick Street.
 
-### Heard. Burger
-- sted: 51.51391, -0.13903
-- google: ChIJzYjnMVIFdkgR8TaqhDz5Dso
-- nettside: https://heardburger.co.uk/
-- booking: https://heardburger.co.uk/bookings
-- status: onskeliste
-- åpent: ma–on 12–22, to–lø 12–23, sø 12–22
-- åpent-kilde: nettside, nov. 2026
-Soho
-
-Burgere, Foubert's Place 31.
-
-- en: Soho
-
-Burgers, 31 Foubert's Place.
-
 ### Ria's
 - sted: 51.51391, -0.13900
 - google: ChIJbYrFVAAFdkgRTqNwv3SP3CY
@@ -873,22 +825,6 @@ Pizza i Detroit-stil, Foubert's Place 29.
 - en: Soho
 
 Detroit-style pizza, 29 Foubert's Place.
-
-### Tattu
-- sted: 51.51555, -0.12991
-- google: ChIJHdd94hwbdkgRihDCyn0FD1Y
-- nettside: https://tattu.co.uk/locations/soho/
-- booking: https://www.sevenrooms.com/explore/tattulondon/reservations/create/search/
-- status: onskeliste
-- åpent: ma–to 12–23, fr–lø 12–01, sø 12–23
-- åpent-kilde: Google, nov. 2026
-Soho
-
-Kinesisk, på taket av Outernet. Denmark Street.
-
-- en: Soho
-
-Chinese, on the Outernet rooftop. Denmark Street.
 
 ### MOI
 - sted: 51.51333, -0.13366
@@ -3947,22 +3883,6 @@ Club Row 1.
 - en: Shoreditch
 
 1 Club Row.
-
-### Mambow
-- sted: 51.55284, -0.05277
-- google: ChIJyZEVG4YddkgRhZtMxBaAFAw
-- nettside: https://www.mambow.co.uk/
-- booking: https://www.opentable.co.uk/r/mambow-reservations-london?restref=277602&lang=en-GB
-- status: onskeliste
-- åpent: on–fr 17.30–22.30, lø 12–15 + 17.30–22.30
-- åpent-kilde: nettside, nov. 2026
-Lower Clapton
-
-Malaysisk, Lower Clapton Road 78.
-
-- en: Lower Clapton
-
-Malaysian, 78 Lower Clapton Road.
 
 ### Manteca
 - sted: 51.52402, -0.08057
