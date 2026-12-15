@@ -8,7 +8,7 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
 
-- 15.12.: London-ønskelista: fjernet Mambow (stenger jan. 2027, Hot Dinners) og kjedene Tattu, Rosa's Thai, Bone Daddies og Heard. Burger (Påls ok).
+- 15.12.: London-ønskelista: fjernet Mambow (stenger jan. 2027, Hot Dinners) og kjedene Tattu, Rosa's Thai, Bone Daddies og Heard. Burger (Påls ok), senere også KIN.
 - 13.12.: «Vis hele byen», «Zoom inn» og valg i lista slutter å følge posisjonen (knappen går til bakgrunn), ellers dro neste
   posisjon kartet tilbake; MapLibre slipper bare ved flytting uten zoom (PR #141, `slippPosisjon()` bruker privat `_onMoveStart`).
 - 13.12.: Fra Pål på ønskelista: London Central MAZA Mayfair, 74 Duke, Wiltons (restauranter, med SevenRooms) og Tiny Wine (bar, Fitzrovia);

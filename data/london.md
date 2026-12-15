@@ -999,22 +999,6 @@ Spanske risretter, Eastcastle Street 64.
 
 Spanish rice dishes, 64 Eastcastle Street.
 
-### KIN
-- sted: 51.51934, -0.14031
-- google: ChIJXymuDyobdkgRaLhsMYzvisk
-- nettside: https://kinlondon.com/cafe
-- booking: https://www.opentable.co.uk/booking/restref/availability?rid=334923
-- status: onskeliste
-- åpent: ma–fr 08.30–16.30, lø–sø 09.30–16.30
-- åpent-kilde: nettside, nov. 2026
-Fitzrovia
-
-Vegetarisk kafé, Foley Street 22.
-
-- en: Fitzrovia
-
-Vegetarian café, 22 Foley Street.
-
 ### Broken Eggs
 - sted: 51.51934, -0.14051
 - google: ChIJAQgrN8AbdkgRGhaGlWPrMDA
