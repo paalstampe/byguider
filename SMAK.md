@@ -44,7 +44,7 @@ Favorittene er små og avgrensede — én gate eller noen kvartaler — ikke hel
 ## Restauranter
 
 - **Kokkeeide restauranter er klart best.** Når et sted er solgt til en profesjonell eier eller en kjede,
-  faller kvaliteten gjerne etter hvert. Velg stedet der kokken eier og står på kjøkkenet.
+  faller kvaliteten gjerne etter hvert. Velg stedet der kokken eier og står på kjøkkenet. Eksempel: Mountain (Tomos Parry, London).
 - **Klassiske institusjoner med stil**: The Grill (New York, «vår favorittrestaurant på verdensbasis»),
   Sant Ambroeus, Scott's, Arlington, Brasserie Hansken, Minetta Tavern, Peter Luger, Franchin.
   Power dining og old school-dining rooms er et pluss.
