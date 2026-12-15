@@ -906,12 +906,11 @@ Wardour Street 84.
 
 84 Wardour Street.
 
-### Mountain
+### Mountain ★
 - sted: 51.51202, -0.13823
 - google: ChIJGXGPYsEFdkgRAIIfSSET698
 - nettside: https://mountainbeakstreet.com/
 - booking: https://www.sevenrooms.com/reservations/mountain
-- status: onskeliste
 - åpent: ma–lø 12–22.30, sø 12–21.30
 - åpent-kilde: nettside, nov. 2026
 Soho
