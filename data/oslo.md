@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 59.9180, 10.7400
 zoom: 13
-oppdatert: 2026-12-13
+oppdatert: 2026-12-16
 tidssone: Europe/Oslo
 ---
 
@@ -1060,6 +1060,19 @@ Italiensk. Frognerveien 9.
 - en: Frogner
 Italian. Frognerveien 9.
 
+### Tomodomo
+- sted: 59.91748, 10.73942
+- google: ChIJlyA6mBBvQUYRcBKuPHPhHHo
+- nettside: https://tomodomo.no/
+- booking: https://selfservice.munu.app/booking/trekanten
+- status: onskeliste
+- åpent: ma–on 15–20, to–fr 15–21, lø 13–21, sø 13–20
+- åpent-kilde: Google, des. 2026
+Sentrum
+Udon og ramen. Pilestredet 24.
+- en: Sentrum
+Udon and ramen. Pilestredet 24.
+
 ## Kaféer
 
 ### Fuglen – Universitetsgata
@@ -1569,6 +1582,18 @@ Sentrum
 Møllergata 38A.
 - en: Sentrum
 Møllergata 38A.
+
+### Brostein
+- sted: 59.90602, 10.77069
+- google: ChIJd8MtiLhvQUYRR36Gb4b6p9w
+- nettside: https://www.brosteinbar.no/
+- status: onskeliste
+- åpent: ma–on 16–00, to–lø 15–01, sø 14–23
+- åpent-kilde: Google, des. 2026
+Gamlebyen
+Bar. St. Halvards gate 23.
+- en: Gamlebyen
+Bar. St. Halvards gate 23.
 
 ## Jazzklubber
 

@@ -6,8 +6,10 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 ## Status nå
 
-Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
+Sist oppdatert: 16. desember 2026. Historikk per dato står i ARKIV.md.
 
+- 16.12.: Oslo-ønskelista: Tomodomo (udon og ramen, Pilestredet 24, booking via Munu) og Brostein (bar, Gamlebyen). Notatene er korte utkast, tider fra Google.
+  La Sirène (bar) finnes ikke i Google Maps eller ved søk; se Åpne spørsmål.
 - 15.12.: London-ønskelista: fjernet Mambow (stenger jan. 2027, Hot Dinners) og kjedene Tattu, Rosa's Thai, Bone Daddies og Heard. Burger (Påls ok), senere også KIN.
 - 13.12.: «Vis hele byen», «Zoom inn» og valg i lista slutter å følge posisjonen (knappen går til bakgrunn), ellers dro neste
   posisjon kartet tilbake; MapLibre slipper bare ved flytting uten zoom (PR #141, `slippPosisjon()` bruker privat `_onMoveStart`).
@@ -18,7 +20,7 @@ Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
   Testet i 390/430 px, mørk modus, desktop og plattformtest; ikke sett på Påls iPhone ennå.
 - 12.12.: Brødsmulene sier «Hjem» / «Home» i stedet for «stam.pe», og lenkene er kobberfarget med understrek og større trykkflate (byguider PR #138, reiseplanlegging PR #67). Folk fant ikke tilbake til forsiden.
   Hjem og Byguider får `?lang=en` på engelsk (`data-lang-lenke`, PR #139), som i reiseplanleggingen.
-- Live på https://stam.pe/byguider/ med seks byer: London (349 oppføringer, 176 på ønskelista), Oslo (134, 24), New York (96, 4),
+- Live på https://stam.pe/byguider/ med seks byer: London (349 oppføringer, 176 på ønskelista), Oslo (136, 26), New York (96, 4),
   Nice (80, 8), Tokyo (86, 7), Bangkok (40, 4). Skjulte byer (`"skjult": true`): Berlin, Mexico City, Kairo og Luxor.
 - Appen er i hovedsak ferdig: MapLibre med papirpalett og mørk modus, nabolag med presise omriss, kjerne og gater,
   flyttbar infoboks, gåturer, ønskeliste, «Nær meg», «Veibeskrivelse», «Del» med delingsside per sted, offline-lagring,
@@ -77,6 +79,7 @@ Sist oppdatert: 13. desember 2026. Historikk per dato står i ARKIV.md.
 
 ## Åpne spørsmål
 
+- Oslo: «La Sirène» (bar) fra Påls liste finnes ikke i Google Maps eller ved nettsøk. Ny, annen skrivemåte, eller adresse?
 - Kairo/Luxor: Winter Palace (Luxor) står på ønskelista, stengt for restaurering til Mandarin Oriental åpner (ventet 2027).
   Gaddis & Co. (bokhandel siden 1907 i Winter Palace-arkaden) er utelatt fordi det er uklart om den er åpen under restaureringen.
   Villa Fayoum finnes ikke i Google Maps ennå; kartet viser landsbyen Tunis. Abydos og Nye Gurna mangler Place ID (koordinater fra kart).
