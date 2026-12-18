@@ -7,7 +7,7 @@ kicker: En høyst subjektiv guide
 kicker-en: An opinionated guide
 senter: 59.9180, 10.7400
 zoom: 13
-oppdatert: 2026-12-16
+oppdatert: 2026-12-18
 tidssone: Europe/Oslo
 ---
 
@@ -707,6 +707,18 @@ Frogner
 Økologisk og sesongbasert. Frognerveien 33.
 - en: Frogner
 Organic and seasonal. Frognerveien 33.
+
+### Alex Sushi
+- sted: 59.91468, 10.72071
+- google: ChIJYdl0NNVtQUYR0d8C8HjwBSQ
+- nettside: https://www.alexsushi.no/
+- booking: https://alexsushi.no/booking
+- åpent: ma–lø 16–22, sø 16–21
+- åpent-kilde: nettside, des. 2026
+Vika
+Sushi. Cort Adelers gate 2.
+- en: Vika
+Sushi. Cort Adelers gate 2.
 
 ### Lasarett Matbar
 - sted: 59.93317, 10.76704
