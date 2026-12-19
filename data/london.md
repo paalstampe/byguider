@@ -10,7 +10,7 @@ zoom: 11
 senter-mobil: 51.5200, -0.1350
 zoom-mobil: 10.7
 utsnitt: Clarendon Cross | London Fields → Spitalfields
-oppdatert: 2026-12-13
+oppdatert: 2026-12-19
 tidssone: Europe/London
 ---
 
@@ -1534,6 +1534,159 @@ Klassisk britisk fisk og skalldyr, Jermyn Street 55.
 - en: St James's
 
 Classic British fish and seafood, 55 Jermyn Street.
+
+### Osteria Vibrato
+- sted: 51.51468, -0.13112
+- google: ChIJC2_r2FwFdkgRKP_iK3rxkD8
+- nettside: https://osteriavibrato.co.uk/
+- booking: https://www.sevenrooms.com/explore/osteriavibrato/reservations/create/search/
+- status: onskeliste
+- åpent: ma–to 12.30–16 + 17–22.30, fr–lø 12.30–16 + 17–22.45, sø 12.30–17
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Soho
+
+Italiensk med martinier og enkel, elegant mat; Nigella Lawsons nye favoritt. Risotto bianco, battuto av saltet torsk, fior di latte-is med balsamico. Greek Street 6.
+
+- en: Soho
+
+Italian with martinis and simple, elegant food; Nigella Lawson’s new favourite. Risotto bianco, salt cod battuto, fior di latte ice cream with balsamic. 6 Greek Street.
+
+### IGNI
+- sted: 51.51243, -0.14333
+- google: ChIJhf2hXgAFdkgR2xeQLBtQiU8
+- nettside: https://ignilondon.com/
+- booking: https://www.sevenrooms.com/explore/ignilondon/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 12–14 + 17.30–21.30
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Mayfair
+
+Smaksmeny med fire, seks eller ni retter over åpen ild og mye sjømat, av Theo Clench (Cycene). Sitt ved disken. St George Street 12.
+
+- en: Mayfair
+
+Tasting menu of four, six or nine courses cooked over live fire, with a focus on seafood, by Theo Clench (Cycene). Sit at the counter. 12 St George Street.
+
+### Cloth Cornhill
+- sted: 51.51330, -0.08612
+- google: ChIJKyheRGMDdkgR5CZoiMJ6KBU
+- nettside: https://www.clothrestaurants.com/cloth-restaurants-cloth-cornhill-london-reservations
+- booking: https://www.clothrestaurants.com/book-cornhill
+- status: onskeliste
+- åpent: ma–fr 11.45–15 + 18–23.30
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+City
+
+Britisk i Simpson’s Tavern, chophouse fra 1757, nå drevet av folkene bak Cloth i Farringdon. Stengt i helgene. Ball Court, Cornhill 38½.
+
+- en: City
+
+British cooking in Simpson’s Tavern, a chophouse from 1757, now run by the team behind Cloth in Farringdon. Closed at weekends. Ball Court, 38½ Cornhill.
+
+### Trèsind
+- sted: 51.51371, -0.14228
+- google: ChIJpSG3PsgFdkgRWvgFddNbHY4
+- nettside: https://tresind.co.uk/
+- booking: https://tresind.co.uk/reservations
+- status: onskeliste
+- åpent: ti–lø 12–14.30 + 17.30–23.30
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Mayfair
+
+Indisk smaksmeny med åtte retter, fra Dubai. Rasam, tortellini med røkt kylling makhani; cocktailbaren Tryst i kjelleren. Hanover Street 13–14.
+
+- en: Mayfair
+
+Eight-course Indian tasting menu, originally from Dubai. Rasam, tortellini with smoked chicken makhani; Tryst cocktail bar downstairs. 13–14 Hanover Street.
+
+### The Sea, The Sea
+- sted: 51.49357, -0.15866
+- google: ChIJB7vIckAFdkgRj5JzyWm-v-s
+- nettside: https://theseathesea.net/
+- booking: https://www.sevenrooms.com/reservations/theseathesea
+- status: onskeliste
+- åpent: ma 09–17, ti–lø 09–21.15, sø 11–15.15
+- åpent-kilde: Google, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Chelsea
+
+Fiskehandel og restaurant med bærekraftig fisk, sashimi og kullgrill. Pavilion Road 243.
+
+- en: Chelsea
+
+Fishmonger and restaurant with sustainable fish, sashimi and a charcoal grill. 243 Pavilion Road.
+
+### Café Clement
+- sted: 51.51136, -0.11471
+- google: ChIJq3kWeDcFdkgRK0eJnCuzgRA
+- nettside: https://stclement.co.uk/cafe-clement/
+- booking: https://www.sevenrooms.com/explore/cafeclement/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 07–23, sø 07–22
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Temple
+
+Brasserie hele dagen i Nick Jones’ nye hotell St Clement. Hummeromelett, oeuf mayonnaise, steak haché; sitt i baren. Temple Place 12.
+
+- en: Temple
+
+All-day brasserie in Nick Jones’s new St Clement hotel. Lobster omelette, oeuf mayonnaise, steak haché; sit at the bar. 12 Temple Place.
+
+### Zylia
+- sted: 51.51024, -0.12421
+- google: ChIJbULaEJIFdkgRZW6RTml3Npw
+- nettside: https://zyliataverna.com/
+- booking: https://www.sevenrooms.com/explore/zyliacoventgarden/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 12–23, sø 12–21
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Covent Garden
+
+Gresk-kypriotisk taverna av Nick Molyviatis (Singburi, Kiln). Grillet fisk, sheftalia, langtidsstekt lammebog. Bedford Street 6.
+
+- en: Covent Garden
+
+Greek-Cypriot taverna by Nick Molyviatis (Singburi, Kiln). Grilled fish, sheftalia, slow-cooked lamb shoulder. 6 Bedford Street.
+
+### Endo Chelsea
+- sted: 51.49170, -0.16128
+- google: ChIJPajY8I4FdkgRFzu3wZJvKHA
+- nettside: https://www.endo-chelsea.com/
+- booking: https://www.endo-chelsea.com/waiting-list/
+- status: onskeliste
+- åpent: on–to 17.45–00, fr–lø 12.15–14.30 + 17.45–00
+- åpent-kilde: Google, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Chelsea
+
+Omakase med ti plasser av Endo Kazutoshi (Endo at the Rotunda), mest britisk villfisk. Blacklands Terrace 8–9.
+
+- en: Chelsea
+
+Ten-seat omakase by Endo Kazutoshi (Endo at the Rotunda), mostly wild British fish. 8–9 Blacklands Terrace.
+
+### The Horses
+- sted: 51.52302, -0.10932
+- google: ChIJvSUQXwAbdkgRm4uheU1gPu0
+- nettside: https://www.thehorsesec1.com/
+- booking: https://www.sevenrooms.com/explore/thehorses/reservations/create/search/
+- status: onskeliste
+- åpent: ma–lø 12–00, sø 12–23
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Clerkenwell
+
+Sjømatrestaurant med østersbar over en pub, fra Public House Group. Pigghvar med chips og erteslaps. Ray Street 26–28.
+
+- en: Clerkenwell
+
+Seafood restaurant with an oyster bar above a pub, from Public House Group. Turbot with chips and mushy peas. 26–28 Ray Street.
 
 ## Kaféer
 
@@ -3426,6 +3579,40 @@ Vinbar under jernbanebuene, med tavlemeny. Tar ikke imot bestillinger. Tips fra 
 
 Railway-arch wine bar with a blackboard menu. No reservations. Tip from Anas. 40 Maltby Street.
 
+### Rosina
+- sted: 51.44380, -0.16768
+- google: ChIJDRvVHgAFdkgRy7x47AV4t1k
+- nettside: https://rosinarestaurant.co.uk/
+- booking: https://rosinarestaurant.co.uk/book-2/
+- status: onskeliste
+- åpent: ma–fr 12–15.30 + 17.30–23, lø 12–15 + 17.30–23, sø 12–23
+- åpent-kilde: Google, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Wandsworth Common
+
+Italiensk nabolagsrestaurant av Adam Byatt (Trinity). Tunfiskcrudo, fylte sardiner, risotto bianco, hjemmelaget pasta. Bellevue Road 35.
+
+- en: Wandsworth Common
+
+Italian neighbourhood restaurant by Adam Byatt (Trinity). Tuna crudo, stuffed sardines, risotto bianco, handmade pasta. 35 Bellevue Road.
+
+### Oudh 1722
+- sted: 51.50412, -0.09497
+- google: ChIJR7AiWMsFdkgRRYjsKu6-jPA
+- nettside: https://www.oudh1722.com/
+- booking: https://www.sevenrooms.com/reservations/oudh1722
+- status: onskeliste
+- åpent: ma–ti 17.30–21.30, on–lø 12–14.30 + 17.30–21.30, sø 12–17
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Borough
+
+Aktar Islams første London-restaurant, indisk mat fra hoffet i Lucknow. Tandoor-reker, oksehale med safranris, nihari av oksekinn. Union Street 66.
+
+- en: Borough
+
+Aktar Islam’s first London restaurant, Indian cooking from the royal court of Lucknow. Tandoor prawn, oxtail with saffron rice, beef cheek nihari. 66 Union Street.
+
 ## Kaféer
 
 ### Blue Brick Cafe
@@ -3930,6 +4117,57 @@ Pakistansk (memoni) hjemmemat: nihari og hjernemasala. Tips fra Anas. Commercial
 - en: Whitechapel
 
 Pakistani (Memoni) home cooking: nihari and brain masala. Tip from Anas. 111–113 Commercial Road.
+
+### Teal by Sally Abé
+- sted: 51.54554, -0.06111
+- google: ChIJzVKG4F8ddkgRqoOKQAXRTpo
+- nettside: https://www.tealbysallyabe.com/
+- booking: https://www.tealbysallyabe.com/book
+- status: onskeliste
+- åpent: on 17.30–23, to–lø 12–14.30 + 17.30–23, sø 12–19
+- åpent-kilde: nettside, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Hackney
+
+Sally Abés (Harwood Arms) første egne restaurant, britisk mat og råvarer. Scotch egg av brawn, terte med devilled crab, blåskjell. Wilton Way 52.
+
+- en: Hackney
+
+Sally Abé’s (Harwood Arms) first restaurant of her own, British dishes and produce. Brawn scotch egg, devilled crab tart, mussels. 52 Wilton Way.
+
+### Tiella
+- sted: 51.53035, -0.06825
+- google: ChIJLw5kBtcddkgRYVMYXsmueP4
+- nettside: https://www.tiella.co.uk/
+- booking: https://www.opentable.com/r/tiella-trattoria-and-bar-london
+- status: onskeliste
+- åpent: ma 17.30–22, ti–lø 12–15 + 17.30–22, sø 12–16
+- åpent-kilde: Google, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Columbia Road
+
+Dara Kleins italienskinspirerte trattoria, før i The Compton Arms, nå i en tidligere pub. Kylling milanese, hjemmerullet pasta, kjøttboller. Columbia Road 109.
+
+- en: Columbia Road
+
+Dara Klein’s Italian-inspired trattoria, formerly at The Compton Arms, now in a former pub. Chicken Milanese, hand-rolled pasta, meatballs. 109 Columbia Road.
+
+### Waterhouse
+- sted: 51.52979, -0.06993
+- google: ChIJtcPF7sUcdkgR2lkThoKSBXA
+- nettside: https://www.restaurantwaterhouse.com/
+- booking: https://www.restaurantwaterhouse.com/book-a-table
+- status: onskeliste
+- åpent: to–fr 18.30–23, lø 12.30–16 + 18.30–23, sø 12.30–17
+- åpent-kilde: nettside og Google, des. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
+Columbia Road
+
+Gabriel Waterhouses britiske smaksmeny med elleve retter i et tidligere keramikkverksted, med røtter i Northumberland. Gode alkoholfrie drikker. Ezra Street 7A.
+
+- en: Columbia Road
+
+Gabriel Waterhouse’s eleven-course British tasting menu in a former pottery studio, rooted in Northumberland. Excellent non-alcoholic pairings. 7A Ezra Street.
 
 ## Kaféer
 

@@ -6,8 +6,11 @@ Eldre status per dato og hele beslutningsloggen ligger i ARKIV.md (lastes ikke a
 
 ## Status nå
 
-Sist oppdatert: 16. desember 2026. Historikk per dato står i ARKIV.md.
+Sist oppdatert: 19. desember 2026. Historikk per dato står i ARKIV.md.
 
+- 19.12.: London-ønskelista: 14 fra FTs «London’s best new restaurants of 2026» (Osteria Vibrato, Teal, IGNI, Rosina, Tiella, Waterhouse,
+  Oudh 1722, Cloth Cornhill, Trèsind, The Sea, The Sea, Café Clement, Zylia, Endo Chelsea, The Horses), med `les:`-lenke til artikkelen og booking.
+  Impala, Cassette, Vesper, Simpson's og Burro fantes fra før. Googles tider var julejustert; to–fr hos Tiella og The Sea, The Sea og søndag hos Rosina er antatt.
 - 16.12.: Oslo-ønskelista: Tomodomo (udon og ramen, Pilestredet 24, booking via Munu) og Brostein (bar, Gamlebyen). Notatene er korte utkast, tider fra Google.
   La Sirène (bar) finnes ikke i Google Maps eller ved søk; se Åpne spørsmål.
 - 15.12.: London-ønskelista: fjernet Mambow (stenger jan. 2027, Hot Dinners) og kjedene Tattu, Rosa's Thai, Bone Daddies og Heard. Burger (Påls ok), senere også KIN.
