@@ -374,6 +374,7 @@ Next to Fortnum & Mason, 45 Jermyn Street.
 - booking: https://www.sevenrooms.com/explore/burro/reservations/create/search/
 - åpent: ma–lø 12.30–15 + 17.30–22.30, sø 12.30–15 + 17.30–21.30
 - åpent-kilde: nettside, nov. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
 Covent Garden
 
 Italiensk-irsk i Floral Court.
@@ -865,6 +866,7 @@ Spanish and British, from Tomos Parry. 16–18 Beak Street.
 - status: onskeliste
 - åpent: ma–lø 12–14.30 + 17–22.30, sø 12–14.30 + 17–21
 - åpent-kilde: nettside, nov. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
 Soho
 
 Middelhavskjøkken, Dean Street 13–14.
@@ -1086,6 +1088,7 @@ Italian, from Francesco Mazzei, at the Corinthia. 10a Northumberland Avenue.
 - status: onskeliste
 - åpent: ma–fr 07–22.45, lø 08–22.45, sø 08–21.45
 - åpent-kilde: Google, nov. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
 Strand
 
 Klassisk britisk, Strand 100.
@@ -1229,6 +1232,7 @@ Chinese, 51 Pimlico Road.
 - status: onskeliste
 - åpent: ti 17.30–22, on–lø 12–14.30 + 17.30–22
 - åpent-kilde: nettside, nov. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
 Exmouth Market
 
 Moderne europeisk, Exmouth Market 8–10.
@@ -1338,6 +1342,7 @@ Italian and Peruvian, 20 Mercer Street.
 - status: onskeliste
 - åpent: ma–lø 12–14.30 + 17.30–21.30, sø 12–14.30 + 17.30–20
 - åpent-kilde: Google, nov. 2026
+- les: Financial Times | London’s best new restaurants of 2026 | https://www.ft.com/content/89faeeab-5355-493b-875b-7a87ef727f7a
 Covent Garden
 
 Restaurant, Maiden Lane 42.
